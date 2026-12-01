@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:54:34.158068+08:00",
+  "counts": {
+    "news": 39,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+        "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/",
+        "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 15:27:42 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
+        "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/",
+        "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 14:29:28 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/",
+        "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 14:23:54 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
+        "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/",
+        "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 14:09:06 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
+        "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/",
+        "summary": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it",
+        "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/",
+        "summary": "Judith Faulker, the revered longtime CEO of Epic, has shepherded the electronic health records giant to industry dominance. Read a deep dive into how her singular focus has brought plenty&#8230;",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure",
+        "url": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/",
+        "summary": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them the closure they needed.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+        "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+        "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 00:37:14 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+        "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+        "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 22:55:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+        "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/",
+        "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 18:07:18 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+        "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/",
+        "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 16:30:16 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+        "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/",
+        "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 15:05:28 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Particle accelerator sales on the rise",
+        "url": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/",
+        "summary": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 14:41:07 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/",
+        "summary": "Drugmakers are taking seriously the possibility that President Trump and Democrats might agree on requiring them to lower prices",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 14:30:26 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Why it’s harder than ever to see a primary care doctor",
+        "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/",
+        "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
+        "source": "STAT News",
+        "published": "Mon, 30 Nov 2026 13:18:30 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—Oracle Chairman David Feinberg steps down; FDA names new acting commissioner</a>",
+        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 7, 2026 3:20pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>",
+        "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+        "summary": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 1, 2026 9:24am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled\" hreflang=\"en\">DEA final rule creates special registration for telemedicine prescribing of controlled substances</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled",
+        "summary": "DEA issued a final rule Monday that creates a permanent pathway for qualified clinicians to prescribe controlled substances to patients via telemedicine without a prior in-person visit.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 30, 2026 11:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/glp-1-bridge-program-has-awareness-problem-survey-finds\" hreflang=\"en\">The GLP-1 Bridge program has an awareness problem, survey finds</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/glp-1-bridge-program-has-awareness-problem-survey-finds",
+        "summary": "The GLP-1 Bridge program offers a path to coverage for seniors, but many still are unaware that it's available, according to a new survey.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 30, 2026 3:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including\" hreflang=\"en\">VillageMD enters agreement to sell ‘substantially’ all operations to strategic partners, including Harbor Health</a>",
+        "url": "https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including",
+        "summary": "Some transactions have already closed, with the remainder expected to close in 2026 or 2027.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 30, 2026 11:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/outcare-health-survey-gaps-affirming-care-lgbtq-patients-persist\" hreflang=\"en\">Survey: 54% of queer patients fear being denied care amid anti-LGBTQ+ climate</a>",
+        "url": "https://www.fiercehealthcare.com/providers/outcare-health-survey-gaps-affirming-care-lgbtq-patients-persist",
+        "summary": "Over half of queer patients currently fear being denied care because of who they are, and many say anti-LGBTQ+ rhetoric and policies make them feel unsafe. The report assessed trust and access, surveying patients and providers.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 30, 2026 2:47pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/uhs-selling-south-carolina-hospital-piedmont-healthcare-500m\" hreflang=\"en\">UHS selling South Carolina hospital to Piedmont Healthcare for $500M</a>",
+        "url": "https://www.fiercehealthcare.com/providers/uhs-selling-south-carolina-hospital-piedmont-healthcare-500m",
+        "summary": "Aiken Regional Medical Centers is headlined by a 211-bed acute care hospital, as well as an integrated 62-bed behavioral care pavilion.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 30, 2026 12:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/rural-communities-face-heavier-chronic-disease-burden-increasing-pressure-pcps\" hreflang=\"en\">Rural communities face heavier chronic disease burden, increasing pressure on PCPs: athenaInstitute</a>",
+        "url": "https://www.fiercehealthcare.com/providers/rural-communities-face-heavier-chronic-disease-burden-increasing-pressure-pcps",
+        "summary": "The report analyzed athenahealth data across 12.3 million rural patients between 2021 and 2025.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 25, 2026 10:43am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/catching-new-ceo-unitedhealthcares-surest\" hreflang=\"en\">Catching up with the new CEO of UnitedHealthcare's Surest</a>",
+        "url": "https://www.fiercehealthcare.com/payers/catching-new-ceo-unitedhealthcares-surest",
+        "summary": "Joe Clark is stepping into the CEO chair at UnitedHealthcare's Surest unit with an eye on affordability.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 25, 2026 11:59am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/after-signature-what-determines-whether-post-acute-partnership-delivers\" hreflang=\"en\">After the Signature: What Determines Whether a Post-Acute Partnership Delivers</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/after-signature-what-determines-whether-post-acute-partnership-delivers",
+        "summary": "For Medicare Advantage plans, choosing a post-acute care partner is a major decision, but it is only the first one.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 23, 2026 10:19am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/how-healthcare-leaders-can-turn-ai-outcomes\" hreflang=\"en\">How healthcare leaders can turn AI into outcomes</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/how-healthcare-leaders-can-turn-ai-outcomes",
+        "summary": "Cotiviti COO Erin Schmuker explains why AI must become an operating strategy built on trusted data, connected workflows and measurable value.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 23, 2026 1:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/doctors-shape-hospital-reputations-ai-barely-registers-global-survey-finds\" hreflang=\"en\">Doctors shape hospital reputations. AI barely registers, a global survey finds.</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/doctors-shape-hospital-reputations-ai-barely-registers-global-survey-finds",
+        "summary": "A survey of 2,500 clinicians in 30 countries ranks AI 18th of 20 reputation drivers. Here's what actually moves a hospital's standing with peers.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 17, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact\" hreflang=\"en\">Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design</a>",
+        "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+        "summary": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:10am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team\" hreflang=\"en\">Novartis reshuffles top cancer team</a>",
+        "url": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+        "summary": "Novartis is swapping around some of the roles at the forefront of its cancer R&amp;D work, Fierce has learned.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:25am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>",
+        "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+        "summary": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:24am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3\" hreflang=\"en\">Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3</a>",
+        "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+        "summary": "Lundbeck’s epilepsy med has reduced seizures in a phase 3 study, validating the company’s $2.5 billion buyout of Longboard Pharmaceuticals.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 8:34am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer\" hreflang=\"en\">NeoGenomics secures Medicare coverage for RaDaR ST in colorectal cancer</a>",
+        "url": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer",
+        "summary": "NeoGenomics has obtained Centers for Medicare &amp; Medicaid Services coverage for its RaDaR ST molecular residual disease (MRD) assay in colorectal cancer (CRC).",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 8:03am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform\" hreflang=\"en\">Johnson &amp; Johnson gets FDA green light for atrial fibrillation treatment platform</a>",
+        "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
+        "summary": "Johnson &amp; Johnson has picked up FDA approval for its VARIPULSE Pro Platform.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 6:36am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate\" hreflang=\"en\">Shionogi to buy F2G for $800M upfront, doubling down on late-stage antifungal candidate</a>",
+        "url": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate",
+        "summary": "Shionogi has struck a deal to buy its partner F2G for $800 million upfront, securing global rights to an antifungal drug candidate that is approaching filings for approval.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 3:20am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio\" hreflang=\"en\">Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio</a>",
+        "url": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+        "summary": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 3:00am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings\" hreflang=\"en\">Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings</a>",
+        "url": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
+        "summary": "Labcorp is ending the year on a buying high as it pens a deal to acquire certain parts of MAKO Medical’s business.",
+        "source": "Fierce Biotech",
+        "published": "Nov 30, 2026 10:33am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflang=\"en\">GSK subs in AZ vet to replace cancer chief heading to BioNTech</a>",
+        "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+        "summary": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
+        "source": "Fierce Biotech",
+        "published": "Nov 30, 2026 10:24am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial\" hreflang=\"en\">J&amp;J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial</a>",
+        "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+        "summary": "A bispecific antibody Johnson &amp; Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
+        "source": "Fierce Biotech",
+        "published": "Nov 30, 2026 9:44am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death\" hreflang=\"en\">Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit</a>",
+        "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+        "summary": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.",
+        "source": "Fierce Biotech",
+        "published": "Nov 30, 2026 9:42am",
+        "importance_hint": 5
+      }
+    ],
+    "papers": [
+      {
+        "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+        "url": "https://huggingface.co/papers/2611.03617",
+        "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in training sets and find that more monofacts consistently yield more discoveries across two open-weight mod",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-19T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+        "url": "https://huggingface.co/papers/2611.38796",
+        "summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-27T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:16:46.701992+08:00",
+  "counts": {
+    "news": 28,
+    "papers": 4
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Kennedy’s definition of ultra-processed foods is here at last",
+        "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/",
+        "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 22:08:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+        "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/",
+        "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 20:23:44 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "How STAT got inside Epic Systems",
+        "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/",
+        "summary": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 18:00:34 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+        "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
+        "summary": "In this edition of STAT's AI Prognosis: Tackling AI-driven coding inflation, ChatGPT's health privacy surprise, and more health AI news.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 15:00:10 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/",
+        "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 14:14:49 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+        "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/",
+        "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 12:55:43 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+        "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+        "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+        "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/",
+        "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+        "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/",
+        "summary": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: What the White House gets right about fixing American science",
+        "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/",
+        "summary": "“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+        "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
+        "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
+        "url": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/",
+        "summary": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved.",
+        "source": "STAT News",
+        "published": "Wed, 02 Dec 2026 08:37:31 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Dengue fever infections have jumped since 2000, new report shows",
+        "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/",
+        "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 23:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+        "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/",
+        "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 22:31:54 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Our new research shows there is a path out of distrust in public health",
+        "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/",
+        "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+        "source": "STAT News",
+        "published": "Tue, 01 Dec 2026 20:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal\" hreflang=\"en\">Gilead adds targets to Genesis AI alliance in expanded $1.3B deal</a>",
+        "url": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
+        "summary": "Gilead has expanded its collaboration with Genesis Molecular AI, paying $25 million upfront and swelling the milestones up to $1.3 billion to add two targets to the alliance.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 9:32am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity\" hreflang=\"en\">CatalYm raises $153M to race Pfizer for oncology opportunity</a>",
+        "url": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
+        "summary": "CatalYm has raised a 140.8 million euro ($153 million) series E round, securing funding for a late-phase oncology race with Pfizer.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 9:06am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026\" hreflang=\"en\">Fierce Biotech Layoff Tracker 2026: Novo shrinks Denmark-based strategy team</a>",
+        "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+        "summary": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team.",
+        "source": "Fierce Biotech",
+        "published": "Dec 23, 2025 10:11am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26\" hreflang=\"en\">Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C</a>",
+        "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+        "summary": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
+        "source": "Fierce Biotech",
+        "published": "Dec 22, 2025 3:30pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages\" hreflang=\"en\">Alterome picks up $140M series C to advance oral KRAS solid tumor drug through clinic</a>",
+        "url": "https://www.fiercebiotech.com/biotech/alterome-picks-140m-series-c-carry-kras-candidate-past-early-stages",
+        "summary": "Precision oncology biotech Alterome Therapeutics has raked in a $140 million series C round to support an early-stage clinical KRAS inhibitor for solid tumors.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 2:48pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years\" hreflang=\"en\">Quantum-focused biotech Qubit Pharma shuts down after 6 years</a>",
+        "url": "https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years",
+        "summary": "Quantum computing may eventually become the future of drug development, but one biotech won’t be around to see that world come into being.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 5:41am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study\" hreflang=\"en\">Argenx’s Vyvgart follow-up hits goals in muscular disease phase 3 study</a>",
+        "url": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
+        "summary": "Argenx’s attempts to bring another drug to market in the wake of its blockbuster Vyvgart came one step closer as the biopharma unveiled a phase 3 win for its muscular disease therapy.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 4:51am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes\" hreflang=\"en\">IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes</a>",
+        "url": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+        "summary": "IQVIA recently launched a new platform to help predict clinical trial outcomes.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 1:38pm",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact\" hreflang=\"en\">Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design</a>",
+        "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+        "summary": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:10am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team\" hreflang=\"en\">Novartis reshuffles top cancer team</a>",
+        "url": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+        "summary": "Novartis is swapping around some of the roles at the forefront of its cancer R&amp;D work, Fierce has learned.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:25am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>",
+        "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+        "summary": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:24am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3\" hreflang=\"en\">Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3</a>",
+        "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+        "summary": "Lundbeck’s epilepsy med has reduced seizures in a phase 3 study, validating the company’s $2.5 billion buyout of Longboard Pharmaceuticals.",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 8:34am",
+        "importance_hint": 5
+      },
+      {
+        "title": "开源周刚过，百灵模型迎海外医生大考：敢唱反调、拒编证据，但仍不能替代真人医生",
+        "url": "https://www.36kr.com/p/4092239454798342",
+        "summary": "回答问题前，医疗AI还要闯过哪些关？",
+        "source": "36Kr 医疗AI",
+        "published": "Tue, 01 Dec 2026 02:30:54 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+        "url": "https://huggingface.co/papers/2611.36109",
+        "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawi",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-25T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+        "url": "https://huggingface.co/papers/2612.00173",
+        "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structur",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-29T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+        "url": "https://huggingface.co/papers/2612.00189",
+        "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteristics, existing gaze prediction models do not explicitly distinguish between these phases. We introduce SCoPE, a finding-conditioned gaze predictor that models the distinct spatial characteristics of search and confirmation through phase-aware fixation history and specialized prediction heads, while text-conditioned evidence grounding guides confirmatory fixations toward findin",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-29T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+        "url": "https://huggingface.co/papers/2612.02356",
+        "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It a",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-30T19:00:00.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

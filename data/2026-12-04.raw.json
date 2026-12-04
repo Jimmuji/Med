@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:38:18.034998+08:00",
+  "counts": {
+    "news": 39,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+        "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+        "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&#038;D spending for newly launched medicines.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 19:38:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Hospital use of generative AI explodes, data show",
+        "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+        "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 16:25:47 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+        "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+        "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 16:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
+        "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/",
+        "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the&#8230;",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 15:37:17 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
+        "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/",
+        "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 15:35:51 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/",
+        "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an immunology drug seen as one of its most important growth drivers",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 14:19:30 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+        "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+        "summary": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 13:15:43 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Rising health care costs are not affecting states equally",
+        "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/",
+        "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 13:05:02 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+        "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/",
+        "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 11:55:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+        "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/",
+        "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 11:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
+        "url": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/",
+        "summary": "Democrats are gearing up for tough probes of RFK Jr. when they return to power.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+        "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/",
+        "summary": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Opinion: Medical schools must build climate change into the curriculum",
+        "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/",
+        "summary": "“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
+        "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/",
+        "summary": "Less than a month before new Medicaid work requirements are supposed to take effect, many states are still struggling with how to implement them.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
+        "url": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
+        "summary": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years.",
+        "source": "STAT News",
+        "published": "Thu, 03 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/unitedhealthcare-ceo-tim-noel-says-insurer-aiming-simplify-provider-experience\" hreflang=\"en\">UnitedHealthcare CEO Tim Noel says insurer has new targets for a simpler provider experience</a>",
+        "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-ceo-tim-noel-says-insurer-aiming-simplify-provider-experience",
+        "summary": "UnitedHealthcare is poised to release a set of commitments aimed at smoothing out the insurer's relationship with providers, CEO Tim Noel said at a conference this week.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 3:57pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot\" hreflang=\"en\">Humana, Ochsner Health team up for prior authorization pilot</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot",
+        "summary": "Humana is teaming up with Ochsner Health for a new pilot that aims to simplify prior authorization.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 5:08pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation\" hreflang=\"en\">Sutter Health, Community Memorial Healthcare exploring affiliation</a>",
+        "url": "https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation",
+        "summary": "Community Memorial Healthcare, a two-hospital nonprofit in Southern California, would potentially join the larger system in the wake of its major merger with Allina Health.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 2:49pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/collaboration-data-access-takeaways-2026-fierce-health-payer-summit\" hreflang=\"en\">Collaboration, data access: Takeaways from the 2026 Fierce Health Payer Summit</a>",
+        "url": "https://www.fiercehealthcare.com/payers/collaboration-data-access-takeaways-2026-fierce-health-payer-summit",
+        "summary": "Health insurance executives, provider leaders and more descended on Orlando this week for the Fierce Health Payer Summit.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 12:51pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices\" hreflang=\"en\">OpenEvidence makes enterprise AI free to integrate for health systems, practices</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+        "summary": "OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide, compatible with any certified electronic health record system and free of license and integration fees.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 1:25pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/roger-healthcare-nabs-30m-series-backed-m13-home-health-ai-platform\" hreflang=\"en\">Roger Healthcare nabs $30M series A, backed by M13, for home health AI platform</a>",
+        "url": "https://www.fiercehealthcare.com/finance/roger-healthcare-nabs-30m-series-backed-m13-home-health-ai-platform",
+        "summary": "The company plans to use the fresh capital to continue building out its AI capabilities beyond documentation into broader legacy workflows, executives say.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 1, 2026 10:47am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/commonwealth-fund-task-force-offers-recommendations-reform-employer-sponsored-insurance\" hreflang=\"en\">Commonwealth Fund task force offers recommendations to reform employer-sponsored insurance</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/commonwealth-fund-task-force-offers-recommendations-reform-employer-sponsored-insurance",
+        "summary": "As healthcare costs rise, stakeholders are taking a look at all parts of the system to identify areas of reform, including for the employer-sponsored insurance market.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 12:43pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/house-passes-bill-aimed-reforming-prior-auth-medicare-advantage\" hreflang=\"en\">House passes bill aimed at reforming prior auth in Medicare Advantage</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/house-passes-bill-aimed-reforming-prior-auth-medicare-advantage",
+        "summary": "Provider groups are cheering a House vote on Wednesday to pass a key piece of legislation that would streamline prior authorization.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 8:21pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-oura-pitches-wearables-payers-tools-early-detection\" hreflang=\"en\">Fierce Health Payer Summit 2026: Oura pitches wearables to payers as tools for early detection</a>",
+        "url": "https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-oura-pitches-wearables-payers-tools-early-detection",
+        "summary": "Oura is making a big bet that wearables can evolve into an always-on layer of primary care, helping health plans and providers identify health risks earlier, improve treatment adherence and engage patients between traditional encounters.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 7:08pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme\" hreflang=\"en\">NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme",
+        "summary": "An investigation found the provider submitted approximately 50,000 fraudulent claims for telehealth calls during the onset of the COVID-19 pandemic",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 12:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/fierce-healthcare-layoff-tracker-2026-job-cuts-eliminations-health-systems-hospitals\" hreflang=\"en\">Fierce Healthcare Layoff Tracker—Stillwater Medical restructure hits 44; RWJBarnabas Health cuts 106</a>",
+        "url": "https://www.fiercehealthcare.com/finance/fierce-healthcare-layoff-tracker-2026-job-cuts-eliminations-health-systems-hospitals",
+        "summary": "Stick with this tracker for the latest layoff and workforce updates from across healthcare.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 23, 2026 4:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/43-senators-push-leadership-another-physician-pay-extension\" hreflang=\"en\">43 senators push leadership for another physician pay extension</a>",
+        "url": "https://www.fiercehealthcare.com/providers/43-senators-push-leadership-another-physician-pay-extension",
+        "summary": "Dozens of bipartisan senators are pushing their leadership to again punt statutory cuts to doctors’ Medicare payments that are set to take effect with the new year.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 12:09pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans\" hreflang=\"en\">Lemba debuts with RNA-silencing platform, plan for series of spinouts</a>",
+        "url": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+        "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 9:10am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program\" hreflang=\"en\">Novo opens $250M AI-focused R&amp;D facility in Waltham alongside incubator program</a>",
+        "url": "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program",
+        "summary": "Novo has become the latest European pharma to expand its R&amp;D presence in Massachusetts, while also unveiling a global program to nurture new biotechs.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 9:59am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela\" hreflang=\"en\">Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela</a>",
+        "url": "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela",
+        "summary": "Just as Ardelyx appeared to be finding its footing after a bruising outlook reset, the biopharma has launched a reorganization that will lay off 20% of its workforce.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 10:13am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win\" hreflang=\"en\">Biogen cushions twin phase 3 systemic lupus failures with cutaneous win</a>",
+        "url": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
+        "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 8:04am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail\" hreflang=\"en\">Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail</a>",
+        "url": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+        "summary": "Ono Pharmaceuticals’ epigenetic regulator has missed the key goal of a phase 2 study in Alzheimer’s disease, but the company said it “remains committed” to the therapy.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 5:12am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing\" hreflang=\"en\">US life sciences real estate rebounds due to early-stage biotech, manufacturing: report</a>",
+        "url": "https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing",
+        "summary": "Following years of occupancy decline in the U.S.’ biggest biotech hubs, some of the vigor began to return to the life sciences real estate market in 2026, according to a new report.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 4:05pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo\" hreflang=\"en\">Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo</a>",
+        "url": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
+        "summary": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 2:48am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device\" hreflang=\"en\">Abbott gets FDA approval for next generation AFib Amulet 360 device</a>",
+        "url": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
+        "summary": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 1:59am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech\" hreflang=\"en\">VDyne picks up $167M to boost valve replacement tech</a>",
+        "url": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
+        "summary": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system to treat tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 1:50am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal\" hreflang=\"en\">Gilead adds targets to Genesis AI alliance in expanded $1.3B deal</a>",
+        "url": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
+        "summary": "Gilead has expanded its collaboration with Genesis Molecular AI, paying $25 million upfront and swelling the milestones up to $1.3 billion to add two targets to the alliance.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 9:32am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity\" hreflang=\"en\">CatalYm raises $153M to race Pfizer for oncology opportunity</a>",
+        "url": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
+        "summary": "CatalYm has raised a 140.8 million euro ($153 million) series E round, securing funding for a late-phase oncology race with Pfizer.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 9:06am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026\" hreflang=\"en\">Fierce Biotech Layoff Tracker 2026: Novo shrinks Denmark-based strategy team</a>",
+        "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+        "summary": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team.",
+        "source": "Fierce Biotech",
+        "published": "Dec 23, 2025 10:11am",
+        "importance_hint": 4
+      }
+    ],
+    "papers": [
+      {
+        "title": "GovernRAG: Governance of Retrieval and Response Generation",
+        "url": "https://huggingface.co/papers/2612.02208",
+        "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. Access-aware retrieval, document versioning, evidence tracking, grounding checks, and abstention address individual failure modes, but do not jointly preserve the scope of a human deployment approval as sources and their derived indexes change. GovernRAG introduces a governance layer with two contracts. The Knowledge-Scope Contract records an immutable deployment snapshot of approved document and c",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-30T19:00:00.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

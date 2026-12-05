@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:40:29.451585+08:00",
+  "counts": {
+    "news": 41,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+        "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/",
+        "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 19:34:27 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+        "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/",
+        "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 18:59:07 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: FDA approves first drug for CNS lymphoma",
+        "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+        "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 17:17:37 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+        "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+        "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 17:11:38 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+        "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
+        "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 16:01:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Up and down the ladder: The latest comings and goings",
+        "url": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/",
+        "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 14:59:55 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
+        "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 14:32:20 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Gearing up for the first FDA-approved psychedelics",
+        "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/",
+        "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 14:25:39 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "New NIH proposal would get research in public much earlier",
+        "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/",
+        "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 13:16:31 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+        "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/",
+        "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+        "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/",
+        "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
+        "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/",
+        "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+        "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/",
+        "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+        "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+        "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+        "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/",
+        "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+        "source": "STAT News",
+        "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps\" hreflang=\"en\">CBO analyzes potential impact, savings from hospital price caps</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps",
+        "summary": "A recent report from the Congressional Budget Office examines policy changes to lower costs in commercial plans—and payers are leaning in.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 5:13pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/cvs-ceo-david-joyner-offers-additional-color-breakup-plans\" hreflang=\"en\">CVS' breakup looks to 'get ahead of where the market is going,' CEO says</a>",
+        "url": "https://www.fiercehealthcare.com/payers/cvs-ceo-david-joyner-offers-additional-color-breakup-plans",
+        "summary": "CVS Health CEO David Joyner offered a look on Wednesday into some of the thinking behind the healthcare giant's decision to split into two companies.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 3:31pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Judge rejects hospitals' bid to block impending 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "The American Hospital Association and others said they plan to appeal the decision, in which a judge said the hospitals' legal arguments are unlikely to succeed.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-scan-ceo-sachin-jain-calls-moral-renewal-healthcare\" hreflang=\"en\">Fierce Health Payer Summit 2026: SCAN CEO Sachin Jain calls for 'moral renewal' in healthcare leadership</a>",
+        "url": "https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-scan-ceo-sachin-jain-calls-moral-renewal-healthcare",
+        "summary": "SCAN Group CEO Sachin Jain, M.D., has a strong take on the healthcare industry's biggest obstacle: it's not regulation, incentives or technology, but leaders’ unwillingness to acknowledge their own role in a dysfunctional system.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 4:00pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price\" hreflang=\"en\">Industry Voices—Who is accountable when AI states a price?</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
+        "summary": "Like most things with AI, the government hasn’t caught up yet on the issue of price transparency accountability. For now it's up to the industry to police itself, writes Turquoise Health President Chris O'Dell.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 11:19am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services\" hreflang=\"en\">Blackbird Health secures $32M series B to expand precision pediatric mental health services</a>",
+        "url": "https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services",
+        "summary": "The provider has supported more than 25,000 patients to date in Pennsylvania, Virginia, Maryland and New Jersey.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 12:13pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement\" hreflang=\"en\">UnitedHealthcare, Temple Health secure new Medicaid contract agreement</a>",
+        "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement",
+        "summary": "The two organizations are also working to invest in initiatives aimed at addressing barriers to better health and expanding care access for underserved populations across Pennsylvania.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 10:32am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins\" hreflang=\"en\">Verily Health chief executive hits the exit as CTO Scott Burke takes reins</a>",
+        "url": "https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+        "summary": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 2:38am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/unitedhealthcare-ceo-tim-noel-says-insurer-aiming-simplify-provider-experience\" hreflang=\"en\">UnitedHealthcare CEO Tim Noel says insurer has new targets for a simpler provider experience</a>",
+        "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-ceo-tim-noel-says-insurer-aiming-simplify-provider-experience",
+        "summary": "UnitedHealthcare is poised to release a set of commitments aimed at smoothing out the insurer's relationship with providers, CEO Tim Noel said at a conference this week.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 3:57pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot\" hreflang=\"en\">Humana, Ochsner Health team up for prior authorization pilot</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot",
+        "summary": "Humana is teaming up with Ochsner Health for a new pilot that aims to simplify prior authorization.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 5:08pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/collaboration-data-access-takeaways-2026-fierce-health-payer-summit\" hreflang=\"en\">Collaboration, data access: Takeaways from the 2026 Fierce Health Payer Summit</a>",
+        "url": "https://www.fiercehealthcare.com/payers/collaboration-data-access-takeaways-2026-fierce-health-payer-summit",
+        "summary": "Health insurance executives, provider leaders and more descended on Orlando this week for the Fierce Health Payer Summit.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 12:51pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation\" hreflang=\"en\">Sutter Health, Community Memorial Healthcare exploring affiliation</a>",
+        "url": "https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation",
+        "summary": "Community Memorial Healthcare, a two-hospital nonprofit in Southern California, would potentially join the larger system in the wake of its major merger with Allina Health.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 2:49pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week\" hreflang=\"en\">'The Top Line': What went down at London Life Sciences Week?</a>",
+        "url": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+        "summary": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry.",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 10:28am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego\" hreflang=\"en\">BMS cuts ribbon at new $530M cancer R&amp;D facility in San Diego</a>",
+        "url": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+        "summary": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&amp;D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 9:26am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters\" hreflang=\"en\">Chutes &amp; Ladders—Biogen vet tapped to steer Alnylam through market challenges</a>",
+        "url": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+        "summary": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 3:53pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets\" hreflang=\"en\">‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&amp;D budgets</a>",
+        "url": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
+        "summary": "It’s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone—which touts itself as the world’s leading alternative asset manager—BXLS has financed some of the biggest deals in Big Pharma.",
+        "source": "Fierce Biotech",
+        "published": "Nov 28, 2026 5:18am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device\" hreflang=\"en\">FDA approves Boston Scientific’s coronary disease device</a>",
+        "url": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+        "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 8:12am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival\" hreflang=\"en\">‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival</a>",
+        "url": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
+        "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 11:45am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins\" hreflang=\"en\">Verily Health chief executive hits the exit as CTO Scott Burke takes reins</a>",
+        "url": "https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+        "summary": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 2:38am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b\" hreflang=\"en\">China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs</a>",
+        "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+        "summary": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 4:19pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026\" hreflang=\"en\">Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team</a>",
+        "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+        "summary": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team.",
+        "source": "Fierce Biotech",
+        "published": "Dec 23, 2025 10:11am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans\" hreflang=\"en\">Lemba debuts with RNA-silencing platform, plan for series of spinouts</a>",
+        "url": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+        "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 9:10am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program\" hreflang=\"en\">Novo opens $250M AI-focused R&amp;D facility in Waltham alongside incubator program</a>",
+        "url": "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program",
+        "summary": "Novo has become the latest European pharma to expand its R&amp;D presence in Massachusetts, while also unveiling a global program to nurture new biotechs.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 9:59am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela\" hreflang=\"en\">Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela</a>",
+        "url": "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela",
+        "summary": "Just as Ardelyx appeared to be finding its footing after a bruising outlook reset, the biopharma has launched a reorganization that will lay off 20% of its workforce.",
+        "source": "Fierce Biotech",
+        "published": "Dec 3, 2026 10:13am",
+        "importance_hint": 4
+      },
+      {
+        "title": "AIE电子展2026开幕日：在“一展双城”的湾区坐标系上，锚定AI产业化",
+        "url": "https://www.36kr.com/p/4096563141100808",
+        "summary": "2026年12月3日，全球智能制造与电子产品博览会（AIE电子展）在澳门与珠海同步启幕，延续“一展双城”的独特格局，以“1+1+6+N”为活动主线，在7万平方米的展览空间里铺开一幅从基础科学到终端场景的完整AI产业化图景。",
+        "source": "36Kr 医疗AI",
+        "published": "Thu, 03 Dec 2026 14:01:14 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "别再把AI当外星生物：DeepMind新论文反击末日论",
+        "url": "https://www.36kr.com/p/4098763243603205",
+        "summary": "谷歌新论文：智能即资源",
+        "source": "36Kr 医疗科技",
+        "published": "Sat, 05 Dec 2026 07:00:26 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+        "url": "https://huggingface.co/papers/2610.10703",
+        "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We introduce OcuBench, a multi-source benchmark comprising 10,280 controllable synthetic pairs, 732 real-i",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-20T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+        "url": "https://huggingface.co/papers/2603.26738",
+        "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpretability methods offer partial insight into model behavior, but their outputs still require expert reinterpretation and do not provide a direct basis for auditing individual predictions. We present SleepVLM, a vision-language model that casts sleep staging as visual reasoning over rendered polysomnography waveform image",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-01T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+        "url": "https://huggingface.co/papers/2612.03699",
+        "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A straightforward strategy is to compute consistency from learned depth or dense correspondence maps. However, because these are aggregated over the whole image without isolating an object of interest, fine foreground detail is diluted and static backgrounds inflate the score.\n  We observe that pretrained VGGT-Ω features contain strong evid",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-01T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

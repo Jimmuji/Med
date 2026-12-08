@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:31:26.838359+08:00",
+  "counts": {
+    "news": 39,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+        "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/",
+        "summary": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Who gets to say no to genetically modified mosquitoes?",
+        "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/",
+        "summary": "Some fear new pest control technologies. Others want the protection from mosquito-borne illness. Who gets to decide?",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz",
+        "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/",
+        "summary": "MAHA Center, which has not previously done direct public health work, received federal funds to overhaul hospital food in West Virginia.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
+        "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/",
+        "summary": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+        "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/",
+        "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 01:10:34 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+        "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/",
+        "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 19:44:35 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+        "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/",
+        "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 15:07:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/",
+        "summary": "Sanofi is \"lagging,” according to Paulo Fontoura, who took over R&#038;D operations three months ago",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 14:00:12 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "DEA limits kratom derivatives nationally",
+        "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/",
+        "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 13:07:22 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+        "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/",
+        "summary": "“The federal government abdicated its responsibility” on measles, six governors write.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+        "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/",
+        "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+        "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
+        "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+        "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
+        "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+        "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/",
+        "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+        "source": "STAT News",
+        "published": "Mon, 07 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+        "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+        "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
+        "source": "STAT News",
+        "published": "Sun, 06 Dec 2026 18:46:57 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey\" hreflang=\"en\">3.2M beneficiaries will be forced to switch Medicare Advantage plans for 2027: survey</a>",
+        "url": "https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey",
+        "summary": "BMA pointed to \"years of underfunding and policy changes\" in Medicare Advantage as driving the trends in an announcement.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 3:27pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows\" hreflang=\"en\">Epic opens the door to third-party AI agents as competition over clinical workflows grows</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+        "summary": "Epic is expanding its AI interoperability strategy with bidirectional connectors that will allow outside AI agents to access clinical data while enabling Epic's own AI tools to work across third-party applications.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 10:37am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more\" hreflang=\"en\">Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more</a>",
+        "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more",
+        "summary": "Sutter Health and Allina Health's 39-hospital merger sets a date, VillageMD's sweeping selloff and more merger and acquisition news from November.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 5:33pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/special-reports/nominations-now-open-fierce-healthcares-fierce-15-2027\" hreflang=\"en\">Nominations now open for Fierce Healthcare's Fierce 15 of 2027</a>",
+        "url": "https://www.fiercehealthcare.com/special-reports/nominations-now-open-fierce-healthcares-fierce-15-2027",
+        "summary": "The Fierce Healthcare team is gearing up to recognize yet another group of 15 healthcare companies that are looking to disrupt the status quo in the industry.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 12:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death\" hreflang=\"en\">Measles update: CDC issues health alert amid ongoing outbreaks and holiday travel; US nears 7,000 cases</a>",
+        "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+        "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 13, 2026 3:23pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/womens-health-app-flo-health-expands-telemedicine-elektra-health-acquisition\" hreflang=\"en\">Women’s health app Flo Health expands into telemedicine with Elektra Health acquisition</a>",
+        "url": "https://www.fiercehealthcare.com/telehealth/womens-health-app-flo-health-expands-telemedicine-elektra-health-acquisition",
+        "summary": "Flo Clinic is expected to formally launch in early 2027 to all U.S.-based users in eligible states aged 18 and older, executives say.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 10:50am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/one-person-multiple-records-hidden-cost-fragmented-identity-healthcare\" hreflang=\"en\">One person, multiple records: The hidden cost of fragmented identity in healthcare</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/one-person-multiple-records-hidden-cost-fragmented-identity-healthcare",
+        "summary": "Healthcare organizations face growing pressure to deliver secure, convenient and personalized experiences throughout the patient and member journey. Each experience begins with a fundamental question: Do we know who this person is?",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 3:45pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/fragmented-records-whole-picture-point-care\" hreflang=\"en\">From fragmented records to the whole picture at the point of care</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/fragmented-records-whole-picture-point-care",
+        "summary": "Care teams spend valuable time piecing together patient histories. See how point-of-care insights help them focus on prevention and the patient.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 3:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/designing-more-transparent-patient-access-journey\" hreflang=\"en\">Designing a more transparent patient access journey</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/designing-more-transparent-patient-access-journey",
+        "summary": "Gifthealth’s Jeremy Richardson discusses how guidance, technology and human support can improve medication access.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 3:03pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/healthcare-needs-simplification-not-more-technology\" hreflang=\"en\">Healthcare needs simplification, not more technology</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/healthcare-needs-simplification-not-more-technology",
+        "summary": "Zelis’ Yusuf Qasim explains how AI, interoperability and payer-provider collaboration can cut administrative complexity.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 11:50am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/your-ai-predicts-who-will-cost-most-can-it-predict-who-you-can-help\" hreflang=\"en\">Your AI Predicts Who Will Cost the Most. Can It Predict Who You Can Help?</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/your-ai-predicts-who-will-cost-most-can-it-predict-who-you-can-help",
+        "summary": "Most risk models tell Medicare Advantage plans who will cost the most. AMC Health’s Jon Shankman argues the better question is whom intervention can help.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 1, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/measuring-ais-real-world-impact-healthcare\" hreflang=\"en\">Measuring AI’s real-world impact in healthcare</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/measuring-ais-real-world-impact-healthcare",
+        "summary": "athenahealth leaders share where AI is reducing administrative work, recovering revenue and creating more time for patient care.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 2, 2026 9:51am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m\" hreflang=\"en\">Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments</a>",
+        "url": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
+        "summary": "San Francisco’s Epana, an AI-based immunology biotech, is kicking off with a $118 million investment to develop precision medicines for autoimmune and chronic inflammatory diseases.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 2:47pm",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins\" hreflang=\"en\">‘We run this flywheel better than anyone’: Lilly CEO eyes ‘durable growth’ as obesity pipeline shines</a>",
+        "url": "https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
+        "summary": "Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 10:17am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing\" hreflang=\"en\">Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing</a>",
+        "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
+        "summary": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 9:27am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives\" hreflang=\"en\">Vistagen rounds off year of clinical failures, layoffs by mulling ‘strategic alternatives’</a>",
+        "url": "https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives",
+        "summary": "Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety. Now, the company is ending 2026 asking some hard questions about its own future.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 9:38am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma\" hreflang=\"en\">A More Responsive Approach to Clinical Trial Execution</a>",
+        "url": "https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma",
+        "summary": "Emerging biopharma companies need more than scientific expertise. Discover how responsive, connected delivery can help navigate trial complexity.",
+        "source": "Fierce Biotech",
+        "published": "Dec 2, 2026 3:01pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline\" hreflang=\"en\">AbbVie turns to Halozyme to Enhanze the Big Pharma’s immunology pipeline</a>",
+        "url": "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline",
+        "summary": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 8:44am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science\" hreflang=\"en\">AI’s Real Value in R&amp;D Is Finishing the Hard Part of Science</a>",
+        "url": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+        "summary": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more.",
+        "source": "Fierce Biotech",
+        "published": "Nov 20, 2026 2:06pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work\" hreflang=\"en\">What Turns Model Intelligence Into Scientific Work</a>",
+        "url": "https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work",
+        "summary": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&amp;D can review and use.",
+        "source": "Fierce Biotech",
+        "published": "Nov 23, 2026 11:02am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation\" hreflang=\"en\">More than one answer: a look at the future of blood cancer innovation</a>",
+        "url": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
+        "summary": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions.",
+        "source": "Fierce Biotech",
+        "published": "Nov 11, 2026 4:35pm",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head\" hreflang=\"en\">Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head</a>",
+        "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
+        "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 3:48pm",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev\" hreflang=\"en\">China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev</a>",
+        "url": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
+        "summary": "Two phase 3 trials of Mabwell’s Nectin-4-directed antibody-drug conjugate have&nbsp;hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer’s Padcev.",
+        "source": "Fierce Biotech",
+        "published": "Dec 7, 2026 3:27am",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models\" hreflang=\"en\">NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research</a>",
+        "url": "https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models",
+        "summary": "The National Cancer Institute has unveiled a repository of more than 2,000 patient-derived cancer models that closely mimic human tumors and could help researchers test experimental therapies ahead of clinical trials.",
+        "source": "Fierce Biotech",
+        "published": "Dec 4, 2026 10:05am",
+        "importance_hint": 5
+      }
+    ],
+    "papers": [
+      {
+        "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+        "url": "https://huggingface.co/papers/2611.32548",
+        "summary": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also discards the device's orientation relative to the body, such as the direction of gravity that separates sitting, standing and lying. We introduce SetCon, which replaces full invariance with selective invariance. It estimates each device's mounting on its known body site from a few unlabeled windows and",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-11-23T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

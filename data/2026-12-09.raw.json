@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T20:13:17.728620+08:00",
+  "counts": {
+    "news": 28,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+        "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/",
+        "summary": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+        "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/",
+        "summary": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+        "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/",
+        "summary": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+        "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/",
+        "summary": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+        "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
+        "summary": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+        "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/",
+        "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 22:43:44 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+        "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/",
+        "summary": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 22:12:45 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
+        "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/",
+        "summary": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 20:14:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+        "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/",
+        "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 18:29:19 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
+        "url": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/",
+        "summary": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 17:56:13 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+        "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/",
+        "summary": "A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 17:15:37 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
+        "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/",
+        "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 17:08:59 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
+        "url": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/",
+        "summary": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 14:52:59 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
+        "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/",
+        "summary": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 14:42:15 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/",
+        "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing obesity treatments with longer-lasting effects",
+        "source": "STAT News",
+        "published": "Tue, 08 Dec 2026 14:41:06 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care\" hreflang=\"en\">Aetna rolling out new programs aimed at more personalized autism care</a>",
+        "url": "https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care",
+        "summary": "Aetna is continuing to build out its personalized care management programs with a new offering that seeks to support members with autism and their families.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai\" hreflang=\"en\">Medical boards group calls for tighter oversight, accountability for autonomous clinical AI</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai",
+        "summary": "The Federation of State Medical Boards is pushing for tighter oversight and accountability for artificial intelligence tools that deliver medical services, such as diagnosing a condition or renewal a medication prescription.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 2:55pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/microsofts-brad-smith-ai-safety-cant-wait-urges-federal-regulation\" hreflang=\"en\">Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/microsofts-brad-smith-ai-safety-cant-wait-urges-federal-regulation",
+        "summary": "The Dec. 8 blog post coincided with the release of a whitepaper from the tech giant proposing five overarching steps to address AI.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 2:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/pcma-rebrand-january-pharmacy-benefits-alliance\" hreflang=\"en\">PCMA to rebrand in January as Pharmacy Benefits Alliance</a>",
+        "url": "https://www.fiercehealthcare.com/payers/pcma-rebrand-january-pharmacy-benefits-alliance",
+        "summary": "The leading lobbying group for pharmacy benefit managers is launching a new brand identity next year.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 12:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/maimonides-health-merge-nyc-health-hospitals-supported-22b-state-grant\" hreflang=\"en\">Maimonides Health, NYC Health + Hospitals merger moves forward with NY attorney general approval</a>",
+        "url": "https://www.fiercehealthcare.com/providers/maimonides-health-merge-nyc-health-hospitals-supported-22b-state-grant",
+        "summary": "Brooklyn, New York-based Maimonides Health is merging with New York City's public health system NYC Health + Hospitals, the organizations announced Dec. 29, 2025.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 29, 2025 2:35pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/wellspan-health-launches-health-innovation-institute-named-retiring-ceo\" hreflang=\"en\">WellSpan Health launches health innovation institute named for retiring CEO</a>",
+        "url": "https://www.fiercehealthcare.com/providers/wellspan-health-launches-health-innovation-institute-named-retiring-ceo",
+        "summary": "The Gapstur Institute for Health Innovation codifies an ahead-of-the-curve mindset championed by the departing leader, and is kicking things off with a \"significant gift\" from General Catalyst.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 4:36pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey\" hreflang=\"en\">3.2M beneficiaries will be forced to switch Medicare Advantage plans for 2027: survey</a>",
+        "url": "https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey",
+        "summary": "BMA pointed to \"years of underfunding and policy changes\" in Medicare Advantage as driving the trends in an announcement.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 3:27pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows\" hreflang=\"en\">Epic opens the door to third-party AI agents as competition over clinical workflows grows</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+        "summary": "Epic is expanding its AI interoperability strategy with bidirectional connectors that will allow outside AI agents to access clinical data while enabling Epic's own AI tools to work across third-party applications.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 10:37am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more\" hreflang=\"en\">Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more</a>",
+        "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more",
+        "summary": "Sutter Health and Allina Health's 39-hospital merger sets a date, VillageMD's sweeping selloff and more merger and acquisition news from November.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 3, 2026 5:33pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/special-reports/nominations-now-open-fierce-healthcares-fierce-15-2027\" hreflang=\"en\">Nominations now open for Fierce Healthcare's Fierce 15 of 2027</a>",
+        "url": "https://www.fiercehealthcare.com/special-reports/nominations-now-open-fierce-healthcares-fierce-15-2027",
+        "summary": "The Fierce Healthcare team is gearing up to recognize yet another group of 15 healthcare companies that are looking to disrupt the status quo in the industry.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 12:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death\" hreflang=\"en\">Measles update: CDC issues health alert amid ongoing outbreaks and holiday travel; US nears 7,000 cases</a>",
+        "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+        "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 13, 2026 3:23pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/womens-health-app-flo-health-expands-telemedicine-elektra-health-acquisition\" hreflang=\"en\">Women’s health app Flo Health expands into telemedicine with Elektra Health acquisition</a>",
+        "url": "https://www.fiercehealthcare.com/telehealth/womens-health-app-flo-health-expands-telemedicine-elektra-health-acquisition",
+        "summary": "Flo Clinic is expected to formally launch in early 2027 to all U.S.-based users in eligible states aged 18 and older, executives say.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 10:50am",
+        "importance_hint": 4
+      },
+      {
+        "title": "重仓全球创新，等风来：医疗早期投资人齐玮与她的「码头」",
+        "url": "https://www.36kr.com/p/4104400115107587",
+        "summary": "“码头的价值不仅要接待船只，更要帮船只抵御风暴。”",
+        "source": "36Kr 医疗AI",
+        "published": "Wed, 09 Dec 2026 02:54:34 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+        "url": "https://huggingface.co/papers/2612.08857",
+        "summary": "Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many questions where the model returns the same answer again and again. We study first-to-repeat sampling (F2R): draw rollouts one at a time and stop the moment some answer appears twice, then return that answer. F2R needs no threshold, no confidence estimate and no training, and the question distribution sets the budget. Across 15 benchmarks spanning math competitions, knowledge, medicine, reasoning and v",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-04T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+        "url": "https://huggingface.co/papers/2612.09708",
+        "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-05T19:00:00.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

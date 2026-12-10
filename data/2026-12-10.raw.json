@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:57:41.909655+08:00",
+  "counts": {
+    "news": 28,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+        "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/",
+        "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 14:33:40 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/",
+        "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 14:29:52 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "How AI could reshape IVF treatments",
+        "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+        "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 12:46:39 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: A nontraditional outlook for biotech in 2027",
+        "url": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/",
+        "summary": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 11:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
+        "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/",
+        "summary": "Chronic pain upended my life. So why was it such a hard story to tell?",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+        "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/",
+        "summary": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine",
+        "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/",
+        "summary": "Are B.S./M.D. programs a \"golden ticket\" — or a trap?",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming",
+        "url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/",
+        "summary": "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+        "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/",
+        "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 19:49:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+        "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+        "summary": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 19:41:20 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+        "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/",
+        "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 19:06:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+        "url": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/",
+        "summary": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 18:51:57 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+        "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/",
+        "summary": "NIH Director Jay Bhattacharya said he would step down if political pressure derailed his mission to “carve out a space for scientists to do their work.”",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 18:29:01 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
+        "url": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/",
+        "summary": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 16:00:27 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+        "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/",
+        "summary": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
+        "source": "STAT News",
+        "published": "Wed, 09 Dec 2026 16:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/infinitus-debuts-ai-chat-agents-pharma-brands-health-plans\" hreflang=\"en\">Infinitus debuts AI chat agents for pharma brands, health plans</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/infinitus-debuts-ai-chat-agents-pharma-brands-health-plans",
+        "summary": "Both Infinitus chat and voice agents operate through the same platform, which the company says shares guardrails and data to create a more connected experience.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 1:49pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work\" hreflang=\"en\">Ascertain lands $24M to scale agentic AI for healthcare administrative work</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
+        "summary": "Ascertain secured $24 million in new funding to expand its agentic AI platform for automating complex healthcare administrative workflows, including prior authorizations, referrals and eligibility verification.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 7:45am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth\" hreflang=\"en\">Ro secures up to $2B financing commitment from General Catalyst to fuel growth</a>",
+        "url": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth",
+        "summary": "The financing deal gives the company access to capital to expand patient acquisition and accelerate growth without raising traditional equity or taking on conventional venture debt, Ro's CEO said.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 3:56pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/sanders-wyden-pledge-move-forward-lightning-speed-healthcare-reform\" hreflang=\"en\">Sanders, Wyden pledge to 'move forward with lightning speed' on healthcare reform</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/sanders-wyden-pledge-move-forward-lightning-speed-healthcare-reform",
+        "summary": "As lawmakers debate what to include in a broad federal spending package, two senators set to lead the charge in the incoming Democrat-controlled Congress are laying the groundwork for a push around Medicare for All.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 2:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—UHG names chief corporate affairs officer; Oracle Chairman David Feinberg steps down</a>",
+        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 7, 2026 3:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding\" hreflang=\"en\">Lawmakers race to avert shutdown as House, Senate diverge on healthcare funding</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+        "summary": "With a government shutdown looming, House and Senate lawmakers have unveiled competing stopgap funding bills that differ on key healthcare provisions, including Medicare payments, prior authorization reform and price transparency.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 11:33am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/hospitals/improving-hospital-care-parkinsons-patients\" hreflang=\"en\">Improving hospital care for Parkinson’s patients</a>",
+        "url": "https://www.fiercehealthcare.com/hospitals/improving-hospital-care-parkinsons-patients",
+        "summary": "Hospitalized patients with Parkinson’s face unique risks that require extra staff training and resources to prevent. This is a case study on how to improve patient safety.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 11:30am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/biotech/sarclisas-future-sanofi-doubt-pharma-pulls-back-oncology-neurology\" hreflang=\"en\">Sarclisa’s future in doubt as Sanofi pulls back from oncology, neurology</a>",
+        "url": "https://www.fiercehealthcare.com/biotech/sarclisas-future-sanofi-doubt-pharma-pulls-back-oncology-neurology",
+        "summary": "Sanofi is mulling whether to let go of the approved multiple myeloma drug Sarclisa as it beats a broader retreat from oncology, multiple sclerosis and neurology.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 9:30am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/doximity-launches-new-tool-streamline-prior-authorization-process-physicians-patients\" hreflang=\"en\">Doximity launches new tool to streamline prior authorization process for physicians, patients</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/doximity-launches-new-tool-streamline-prior-authorization-process-physicians-patients",
+        "summary": "PayerProof cross-checks patient notes against insurer policies to reduce errors when composing prior authorization letters, the company says.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 1:51pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b\" hreflang=\"en\">Alloy Health lands $13M to broaden midlife women's health services</a>",
+        "url": "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
+        "summary": "Alloy Health, a virtual platform serving women in midlife, picked up $13 million in fresh funding as looks to capitalize on growing demand for menopause treatments and expand into other areas of women's health, particularly sexual wellness.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 7:37am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match\" hreflang=\"en\">Knowtex launches AI-powered clinical trials agent to auto-screen and match patients</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
+        "summary": "Executives say it is the first AI solution for auto-screening and matching patients in clinical trials.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 4:23pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care\" hreflang=\"en\">Aetna rolling out new programs aimed at more personalized autism care</a>",
+        "url": "https://www.fiercehealthcare.com/payers/aetna-rolling-out-new-programs-aimed-more-personalized-autism-care",
+        "summary": "Aetna is continuing to build out its personalized care management programs with a new offering that seeks to support members with autism and their families.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "重仓全球创新，等风来：医疗早期投资人齐玮与她的「码头」",
+        "url": "https://www.36kr.com/p/4104400115107587",
+        "summary": "“码头的价值不仅要接待船只，更要帮船只抵御风暴。”",
+        "source": "36Kr 医疗AI",
+        "published": "Wed, 09 Dec 2026 02:54:34 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+        "url": "https://huggingface.co/papers/2612.09279",
+        "summary": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold SO(n), calling for the need of geometrically principled merging methods that give a full geometric treatment to tasks. In this work, we generalize a framework that allows for deriving well-known Euclidean merge rules to when model weights naturally belong to a Riemannian manifold, leading to the notion of tangent space task vectors. We present two derivations of the framework, expanding t",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-05T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+        "url": "https://huggingface.co/papers/2612.15352",
+        "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.\n  To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot co",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-08T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+        "url": "https://huggingface.co/papers/2612.01540",
+        "summary": "Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a benchmark of 81 feature-level tasks drawn from 33 open-source repositories across eight biomedical domains and eight programming languages. We construct the tasks with MedCarve, a multi-ag",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-07T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

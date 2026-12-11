@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:58:51.318084+08:00",
+  "counts": {
+    "news": 15,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+        "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+        "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 15:39:10 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Up and down the ladder: The latest comings and goings",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/",
+        "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:53:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+        "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:19:58 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+        "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/",
+        "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "CMS delays consequential rule on trans youth care",
+        "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/",
+        "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 12:47:37 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+        "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/",
+        "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 11:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
+        "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/",
+        "summary": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
+        "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/",
+        "summary": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
+        "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/",
+        "summary": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+        "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/",
+        "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "The new villain in GTA 6 is health care",
+        "url": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/",
+        "summary": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+        "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/",
+        "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 22:51:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+        "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+        "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 19:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
+        "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/",
+        "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 18:06:54 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Democrats to target insurance execs",
+        "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/",
+        "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
+        "source": "STAT News",
+        "published": "Thu, 10 Dec 2026 15:54:05 +0000",
+        "importance_hint": 4
+      }
+    ],
+    "papers": [
+      {
+        "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+        "url": "https://huggingface.co/papers/2612.15683",
+        "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metri",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-08T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

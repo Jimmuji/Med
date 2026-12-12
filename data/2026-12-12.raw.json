@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T23:14:56.302248+08:00",
+  "counts": {
+    "news": 27,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+        "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+        "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 15:00:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+        "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+        "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+        "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+        "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay&#8230;",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 02:04:17 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "CDC measles death tally now matches what’s been reported by states",
+        "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/",
+        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 19:36:43 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+        "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/",
+        "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 18:36:08 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+        "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+        "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 15:39:10 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Up and down the ladder: The latest comings and goings",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/",
+        "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:53:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+        "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:19:58 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+        "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/",
+        "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "CMS delays consequential rule on trans youth care",
+        "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/",
+        "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 12:47:37 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+        "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/",
+        "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 11:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
+        "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/",
+        "summary": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
+        "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/",
+        "summary": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
+        "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/",
+        "summary": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+        "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/",
+        "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding\" hreflang=\"en\">Lawmakers poised to avert government shutdown, healthcare reforms on docket for next week: reports</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+        "summary": "The stopgap bill to avert a government shutdown cleared a key Senate hurdle this afternoon ahead of a likely passage later tonight, per media reports.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 11:33am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027\" hreflang=\"en\">In a volatile market, these are the trends employers should watch in 2027</a>",
+        "url": "https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027",
+        "summary": "Volatility is the new normal in healthcare, and that's forcing employers to think differently about their approach to benefits, vendor relationships and care delivery, according to the Business Group on Health.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 3:12pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming\" hreflang=\"en\">CMS delays rule restricting gender-affirming care for minors at hospitals by one year</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming",
+        "summary": "CMS delayed by one year a final rule that would bar Medicare- and Medicaid-certified hospitals from providing gender-affirming care to minors.",
+        "source": "Fierce Healthcare",
+        "published": "Jul 14, 2026 2:53pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share\" hreflang=\"en\">Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+        "summary": "The latest news from Zocdoc, OpenAI, Quest Diagnostics, Labcorp, Atlantic Health, Hyro and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 3:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract\" hreflang=\"en\">Larry Ellison says Oracle has fixed VA EHR's fundamental flaws, defends $17B contract increase</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract",
+        "summary": "Oracle Chairperson Larry Ellison defended a nearly $17 billion increase in the company's VA EHR contract, saying a major redesign has put the troubled project back on track despite ongoing concerns about costs and patient safety.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 8:36am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model\" hreflang=\"en\">Op-ed: Another prescription won't cure America's broken model</a>",
+        "url": "https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model",
+        "summary": "Fixing America’s runaway drug costs requires holistic changes to the misaligned practices of traditional pharmacy benefit managers, writes LucyRx Founder and CEO David Blair.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 11:49am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond\" hreflang=\"en\">Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+        "summary": "Humana forecast 2027 adjusted earnings of at least $20 per share Thursday, above Wall Street estimates, and is targeting at least $42 for 2028. The insurer is also aiming for 11% to 15% annual growth beyond that as Medicare Advantage recovers from years of cost pressure.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 4:41pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff\" hreflang=\"en\">Individual market enrollment down 21% as of September: KFF</a>",
+        "url": "https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff",
+        "summary": "Enrollment in individual market plans fell by 21% from September 2025 to September 2026, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 3:14pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans\" hreflang=\"en\">Stellarus rolls out marketplace to help health plans adopt new technologies</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans",
+        "summary": "Health tech company Stellarus launched a marketplace designed to help health plans more easily access and deploy innovative healthcare solutions.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 12:45pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/ihi-forum-ai-aging-take-center-stage-annual-gathering\" hreflang=\"en\">At IHI Forum, AI's promise takes center stage alongside the human side of healthcare</a>",
+        "url": "https://www.fiercehealthcare.com/providers/ihi-forum-ai-aging-take-center-stage-annual-gathering",
+        "summary": "The event drew over 2,300 people from 25 countries to Phoenix, featuring sessions on healthcare costs, AI and an excursion to ASU's AI Cloud Innovation Center.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 12:50pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence\" hreflang=\"en\">Medscape expands clinical AI to help doctors navigate conflicting evidence</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence",
+        "summary": "Medscape is expanding its clinical AI platform with a new capability called Gray Areas, designed to help physicians navigate conflicting medical evidence and uncertain treatment decisions.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 12:51pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian\" hreflang=\"en\">Luigi Mangione to face state trial over murder of UnitedHealthcare CEO Brian Thompson</a>",
+        "url": "https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian",
+        "summary": "A New York judge has ruled that the state case against Luigi Mangione over the murder of former UnitedHealthcare CEO Brian Thompson can move forward, per media reports.",
+        "source": "Fierce Healthcare",
+        "published": "Aug 14, 2026 11:28am",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+        "url": "https://huggingface.co/papers/2612.15683",
+        "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metri",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-08T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

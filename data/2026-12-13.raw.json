@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T22:01:24.376951+08:00",
+  "counts": {
+    "news": 22,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+        "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+        "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+        "source": "STAT News",
+        "published": "Sun, 13 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+        "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+        "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 22:49:42 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+        "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+        "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 15:00:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+        "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+        "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+        "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+        "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay&#8230;",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 02:04:17 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "CDC measles death tally now matches what’s been reported by states",
+        "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/",
+        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 19:36:43 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+        "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/",
+        "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 18:36:08 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+        "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+        "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 15:39:10 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Up and down the ladder: The latest comings and goings",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/",
+        "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:53:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+        "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+        "source": "STAT News",
+        "published": "Fri, 11 Dec 2026 14:19:58 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding\" hreflang=\"en\">Senate passes stopgap funding bill to avert government shutdown</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+        "summary": "Just hours before the deadline to avoid a government shutdown, the Senate passed a stopgap funding bill and sent the legislation to President Donald Trump's desk.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 11:33am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027\" hreflang=\"en\">In a volatile market, these are the trends employers should watch in 2027</a>",
+        "url": "https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027",
+        "summary": "Volatility is the new normal in healthcare, and that's forcing employers to think differently about their approach to benefits, vendor relationships and care delivery, according to the Business Group on Health.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 3:12pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming\" hreflang=\"en\">CMS delays rule restricting gender-affirming care for minors at hospitals by one year</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming",
+        "summary": "CMS delayed by one year a final rule that would bar Medicare- and Medicaid-certified hospitals from providing gender-affirming care to minors.",
+        "source": "Fierce Healthcare",
+        "published": "Jul 14, 2026 2:53pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share\" hreflang=\"en\">Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+        "summary": "The latest news from Zocdoc, OpenAI, Quest Diagnostics, Labcorp, Atlantic Health, Hyro and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 3:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare\" hreflang=\"en\">Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
+        "summary": "The acquisition advances Fabric's strategy to build a comprehensive, AI-enabled care delivery platform that combines virtual care with ongoing, personalized primary care, executives said.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 12, 2026 7:26pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract\" hreflang=\"en\">Larry Ellison says Oracle has fixed VA EHR's fundamental flaws, defends $17B contract increase</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract",
+        "summary": "Oracle Chairperson Larry Ellison defended a nearly $17 billion increase in the company's VA EHR contract, saying a major redesign has put the troubled project back on track despite ongoing concerns about costs and patient safety.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 8:36am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model\" hreflang=\"en\">Op-ed: Another prescription won't cure America's broken model</a>",
+        "url": "https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model",
+        "summary": "Fixing America’s runaway drug costs requires holistic changes to the misaligned practices of traditional pharmacy benefit managers, writes LucyRx Founder and CEO David Blair.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 11:49am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond\" hreflang=\"en\">Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+        "summary": "Humana forecast 2027 adjusted earnings of at least $20 per share Thursday, above Wall Street estimates, and is targeting at least $42 for 2028. The insurer is also aiming for 11% to 15% annual growth beyond that as Medicare Advantage recovers from years of cost pressure.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 4:41pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff\" hreflang=\"en\">Individual market enrollment down 21% as of September: KFF</a>",
+        "url": "https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff",
+        "summary": "Enrollment in individual market plans fell by 21% from September 2025 to September 2026, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 3:14pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans\" hreflang=\"en\">Stellarus rolls out marketplace to help health plans adopt new technologies</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans",
+        "summary": "Health tech company Stellarus launched a marketplace designed to help health plans more easily access and deploy innovative healthcare solutions.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 12:45pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/ihi-forum-ai-aging-take-center-stage-annual-gathering\" hreflang=\"en\">At IHI Forum, AI's promise takes center stage alongside the human side of healthcare</a>",
+        "url": "https://www.fiercehealthcare.com/providers/ihi-forum-ai-aging-take-center-stage-annual-gathering",
+        "summary": "The event drew over 2,300 people from 25 countries to Phoenix, featuring sessions on healthcare costs, AI and an excursion to ASU's AI Cloud Innovation Center.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 12:50pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence\" hreflang=\"en\">Medscape expands clinical AI to help doctors navigate conflicting evidence</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence",
+        "summary": "Medscape is expanding its clinical AI platform with a new capability called Gray Areas, designed to help physicians navigate conflicting medical evidence and uncertain treatment decisions.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 12:51pm",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+        "url": "https://huggingface.co/papers/2612.15683",
+        "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metri",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-08T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

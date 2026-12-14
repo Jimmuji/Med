@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T23:07:13.121266+08:00",
+  "counts": {
+    "news": 25,
+    "papers": 4
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
+        "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/",
+        "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 15:01:46 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/",
+        "summary": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 14:28:32 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
+        "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/",
+        "summary": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 13:37:51 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
+        "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/",
+        "summary": "Bristol Myers Squibb said its closely watched experimental blood thinner failed in a large Phase 3 trial.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 13:04:44 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
+        "url": "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/",
+        "summary": "A once-yearly psoriasis drug developed by Oruka Therapeutics was effective in a mid-stage study, setting the experimental treatment up as a serious challenger to AbbVie’s Skyrizi.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 12:52:28 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "What does it mean to be ‘cured’ of a cancer?",
+        "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/",
+        "summary": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical&#8230;",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 12:49:25 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: From two investors, a look at the future of medical data",
+        "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/",
+        "summary": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+        "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/",
+        "summary": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+        "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/",
+        "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+        "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
+        "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+        "source": "STAT News",
+        "published": "Mon, 14 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+        "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
+        "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+        "source": "STAT News",
+        "published": "Sun, 13 Dec 2026 22:03:48 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+        "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+        "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+        "source": "STAT News",
+        "published": "Sun, 13 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+        "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+        "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+        "source": "STAT News",
+        "published": "Sat, 12 Dec 2026 22:49:42 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/ai-cant-fix-documentation-alone-accuity-executive-says\" hreflang=\"en\">AI can't fix documentation alone, Accuity executive says</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/ai-cant-fix-documentation-alone-accuity-executive-says",
+        "summary": "Better clinical documentation can strengthen quality reporting and support a health system’s bottom line. Here’s how.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 2:49pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/how-primary-care-can-reshape-specialty-care-costs\" hreflang=\"en\">How Primary Care Can Reshape Specialty Care Costs</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/how-primary-care-can-reshape-specialty-care-costs",
+        "summary": "Keith Pinter discusses how value-based primary care, virtual-first specialty care and practical AI could improve access and total cost of care.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 7, 2026 3:35pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/beyond-treatment-new-approach-chronic-disease-management\" hreflang=\"en\">Beyond Treatment: A New Approach to Chronic Disease Management</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/beyond-treatment-new-approach-chronic-disease-management",
+        "summary": "Medication is only part of the equation. Managing chronic disease takes treatment, education, lifestyle changes and ongoing support.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 8, 2026 10:44am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/delegated-credentialing-without-multi-year-build-new-path-healthcare-organizations\" hreflang=\"en\">Delegated Credentialing Without the Multi-Year Build: A New Path for Healthcare Organizations</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/delegated-credentialing-without-multi-year-build-new-path-healthcare-organizations",
+        "summary": "Medallion's new Fast Track Network offers healthcare organizations a path to faster payer enrollment without spending years getting delegated themselves.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 10:05am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding\" hreflang=\"en\">Trump signs stopgap funding bill to avert government shutdown</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+        "summary": "Just hours before the deadline to avoid a government shutdown, the Senate passed a stopgap funding bill and sent the legislation to President Donald Trump's desk.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 9, 2026 11:33am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027\" hreflang=\"en\">In a volatile market, these are the trends employers should watch in 2027</a>",
+        "url": "https://www.fiercehealthcare.com/payers/volatile-market-these-are-trends-employers-should-watch-2027",
+        "summary": "Volatility is the new normal in healthcare, and that's forcing employers to think differently about their approach to benefits, vendor relationships and care delivery, according to the Business Group on Health.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 3:12pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming\" hreflang=\"en\">CMS delays rule restricting gender-affirming care for minors at hospitals by one year</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming",
+        "summary": "CMS delayed by one year a final rule that would bar Medicare- and Medicaid-certified hospitals from providing gender-affirming care to minors.",
+        "source": "Fierce Healthcare",
+        "published": "Jul 14, 2026 2:53pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share\" hreflang=\"en\">Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+        "summary": "The latest news from Zocdoc, OpenAI, Quest Diagnostics, Labcorp, Atlantic Health, Hyro and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 3:24pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare\" hreflang=\"en\">Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
+        "summary": "The acquisition advances Fabric's strategy to build a comprehensive, AI-enabled care delivery platform that combines virtual care with ongoing, personalized primary care, executives said.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 12, 2026 7:26pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract\" hreflang=\"en\">Larry Ellison says Oracle has fixed VA EHR's fundamental flaws, defends $17B contract increase</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract",
+        "summary": "Oracle Chairperson Larry Ellison defended a nearly $17 billion increase in the company's VA EHR contract, saying a major redesign has put the troubled project back on track despite ongoing concerns about costs and patient safety.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 8:36am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model\" hreflang=\"en\">Op-ed: Another prescription won't cure America's broken model</a>",
+        "url": "https://www.fiercehealthcare.com/payers/op-ed-another-prescription-wont-cure-americas-broken-model",
+        "summary": "Fixing America’s runaway drug costs requires holistic changes to the misaligned practices of traditional pharmacy benefit managers, writes LucyRx Founder and CEO David Blair.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 11:49am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond\" hreflang=\"en\">Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+        "summary": "Humana forecast 2027 adjusted earnings of at least $20 per share Thursday, above Wall Street estimates, and is targeting at least $42 for 2028. The insurer is also aiming for 11% to 15% annual growth beyond that as Medicare Advantage recovers from years of cost pressure.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 10, 2026 4:41pm",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+        "url": "https://huggingface.co/papers/2612.18396",
+        "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This li",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-10T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+        "url": "https://huggingface.co/papers/2612.03355",
+        "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce LatentCommBench, an evaluation benchmark with targeted mechanism analyses that compares seven representati",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-01T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+        "url": "https://huggingface.co/papers/2612.16318",
+        "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-09T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+        "url": "https://huggingface.co/papers/2612.12662",
+        "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubrics from original requests and reference media and freezes them before examining candidates for scoring. A Judge Agent adaptively gathers evidence to assess criteria across rewritten prompts, available",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-07T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

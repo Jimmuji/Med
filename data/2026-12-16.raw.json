@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:56:34.516098+08:00",
+  "counts": {
+    "news": 27,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+        "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/",
+        "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 18:56:23 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+        "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
+        "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 16:45:31 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+        "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/",
+        "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 16:27:47 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
+        "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/",
+        "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 15:28:47 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Congress bans disability discrimination in organ transplants",
+        "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/",
+        "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 15:24:11 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Major health package is in Senate’s hands",
+        "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/",
+        "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 15:04:02 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The top earning health tech CEOs",
+        "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/",
+        "summary": "In this edition of STAT's Health Tech: Top health tech CEO pay, Nobel laureate David Baker faces allegations of fake data, and more",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 14:53:45 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/",
+        "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 14:20:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Medical school should split into physician and surgery tracks",
+        "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/",
+        "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\"",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+        "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/",
+        "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
+        "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/",
+        "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+        "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/",
+        "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+        "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/",
+        "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 08:59:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+        "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/",
+        "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 08:39:46 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
+        "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+        "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 03:52:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed\" hreflang=\"en\">Epic, health systems disclose new details in patient data lawsuit as Health Gorilla dismissed from the case</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed",
+        "summary": "In a newly filed motion, Epic and the other plaintiffs reveal new details about how the companies allegedly obtained and sold sensitive patient health information for financial gain while also attempting to conceal their reasons for taking records from interoperability networks.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 11:28am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide\" hreflang=\"en\">HHS awards $218.5M to strengthen, expand community behavioral health clinics nationwide</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide",
+        "summary": "Total funding is projected to reach up to $866 million over the next four years, officials said.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 11:02am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring\" hreflang=\"en\">AI wearables company Vilo rolls out smart ring</a>",
+        "url": "https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring",
+        "summary": "Built on Signal OS, the Vilo Ring constantly tracks various health metrics, including sleep data, heart rate, temperature and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 10:13am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide\" hreflang=\"en\">Millie rolls out AI-driven clinical operating system for healthcare providers nationwide</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide",
+        "summary": "Millie OS connects patient interactions with operational workflows that span the entire care journey, including through it’s AI patient navigator Maia.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 12:06pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool\" hreflang=\"en\">Abridge brings traditional dictation, clinical AI together in new desktop tool</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
+        "summary": "Clinical AI platform Abridge rolled out a new desktop experience that combines traditional medical dictation, AI-generated clinical notes and an AI-powered clinical assistant into one platform.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:14pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas\" hreflang=\"en\">Glimmer Health, Rural Health Hub partner to expand rural chronic pain care access in Texas</a>",
+        "url": "https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas",
+        "summary": "The partnership will allows patients to see pain specialists directly from local clinics via telehealth appointments.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 3:56pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/portfolio-editing-may-be-next-big-trend-healthcare-ma-pwc\" hreflang=\"en\">Portfolio editing may be the next big trend in healthcare M&amp;A: PwC</a>",
+        "url": "https://www.fiercehealthcare.com/finance/portfolio-editing-may-be-next-big-trend-healthcare-ma-pwc",
+        "summary": "As rising costs continue to pressure healthcare organizations, determining the strongest portfolio may become the more effective strategy compared to simply building scale, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 4:47pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Lawmakers are now turning their focus to health reform. Here are 3 key elements</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "Now that lawmakers have pushed through a bill to avoid a government shutdown, focus turns to legislative priorities that were set aside for the stopgap funding bill, including a number of key healthcare provisions.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts\" hreflang=\"en\">Tampa General Hospital reignites court fight with Eli Lilly over 340B discounts in new suit</a>",
+        "url": "https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts",
+        "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
+        "source": "Fierce Healthcare",
+        "published": "Jul 8, 2026 3:48pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—Froedtert ThedaCare CEO steps down; Withings taps healthcare vet to lead medical strategy</a>",
+        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 7, 2026 3:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies\" hreflang=\"en\">Current Health raises $17M to scale AI platform for advanced cancer therapies</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies",
+        "summary": "Eighteen months since co-founder Christopher McGhee reacquired Current Health from Best Buy, the company secured $17 million to expand its advanced therapy monitoring business.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 12:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/trump-administration-delays-enforcement-medicaid-work-requirements-six-months\" hreflang=\"en\">31 states opt into grace period for Medicaid work requirement enforcement: KFF</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/trump-administration-delays-enforcement-medicaid-work-requirements-six-months",
+        "summary": "A new analysis from KFF shows that 31 states have opted into that hold harmless period.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 13, 2026 7:13pm",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+        "url": "https://huggingface.co/papers/2612.17933",
+        "summary": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a trajectory-level diagnostician. Reading a failed student chain, the teacher locates where reasoning de",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-10T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+        "url": "https://huggingface.co/papers/2607.27955",
+        "summary": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology & Biotechnology, Materials & Chemistry, Imaging & Measurement, Physics, and Psychology. Each schema defines reusable fields for describing process instances, including inputs, outputs, materials, instruments or software, parameters, conditions, procedural steps, mea",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-11T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+        "url": "https://huggingface.co/papers/2612.18693",
+        "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed to reason across time and changing viewpoints. We present LiveSpace, a training-free framework that combines online spatial memory construction with query-aware reasoning. As video arrives, LiveSpace ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-10T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

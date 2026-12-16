@@ -1,12 +1,60 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:56:34.516098+08:00",
+  "generated_at": "2026-12-16T19:59:51.722554+08:00",
   "counts": {
-    "news": 27,
+    "news": 28,
     "papers": 3
   },
   "items": {
     "news": [
+      {
+        "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+        "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/",
+        "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
+        "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/",
+        "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+        "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
+        "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+        "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/",
+        "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+        "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/",
+        "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+        "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/",
+        "summary": "Highlights from the biggest hematology meeting of the year.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 20:29:15 +0000",
+        "importance_hint": 4
+      },
       {
         "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
         "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/",
@@ -80,55 +128,39 @@
         "importance_hint": 4
       },
       {
-        "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-        "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/",
-        "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
-        "importance_hint": 4
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/insurers-set-neutral-2027-outlook-cost-management-efforts-take-effect-fitch-ratings\" hreflang=\"en\">Insurers set for a 'neutral' 2027 outlook as cost management efforts take effect: Fitch Ratings</a>",
+        "url": "https://www.fiercehealthcare.com/payers/insurers-set-neutral-2027-outlook-cost-management-efforts-take-effect-fitch-ratings",
+        "summary": "Fitch Ratings has assigned insurers a \"neutral\" outlook for 2027, with rising medical costs set to carry forward as the primary pressure point for the industry.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 2:57pm",
+        "importance_hint": 3
       },
       {
-        "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-        "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/",
-        "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
-        "importance_hint": 4
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear\" hreflang=\"en\">CMS touts early success of AI prior auth model but patient impact remains unclear</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear",
+        "summary": "CMS touting the first six months of its technology-assisted prior authorization model as an early success in reducing unnecessary Medicare services and preventing fraud.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 3:43pm",
+        "importance_hint": 3
       },
       {
-        "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-        "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/",
-        "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 09:30:00 +0000",
-        "importance_hint": 4
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements\" hreflang=\"en\">AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
+        "summary": "The principles seek to guide healthcare AI regulatory sandboxes’ design, governance and evaluation.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 1:15pm",
+        "importance_hint": 3
       },
       {
-        "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
-        "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/",
-        "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 08:59:50 +0000",
-        "importance_hint": 4
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group\" hreflang=\"en\">Court dismisses $2.1B Medicare Advantage fraud suit against UnitedHealth Group</a>",
+        "url": "https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group",
+        "summary": "UnitedHealth Group emerged victorious in a long-running lawsuit over an alleged $2.1 billion in Medicare fraud.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 15, 2026 11:35am",
+        "importance_hint": 3
       },
       {
-        "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
-        "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/",
-        "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 08:39:46 +0000",
-        "importance_hint": 4
-      },
-      {
-        "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
-        "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
-        "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
-        "source": "STAT News",
-        "published": "Tue, 15 Dec 2026 03:52:00 +0000",
-        "importance_hint": 4
-      },
-      {
-        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed\" hreflang=\"en\">Epic, health systems disclose new details in patient data lawsuit as Health Gorilla dismissed from the case</a>",
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed\" hreflang=\"en\">Epic, health systems disclose new details in patient data lawsuit as Health Gorilla exits the case</a>",
         "url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed",
         "summary": "In a newly filed motion, Epic and the other plaintiffs reveal new details about how the companies allegedly obtained and sold sensitive patient health information for financial gain while also attempting to conceal their reasons for taking records from interoperability networks.",
         "source": "Fierce Healthcare",
@@ -144,19 +176,19 @@
         "importance_hint": 4
       },
       {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide\" hreflang=\"en\">Millie rolls out AI-driven clinical operating system for healthcare providers nationwide</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide",
+        "summary": "Millie OS connects patient interactions with operational workflows that span the entire care journey, including through its AI patient navigator Maia.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 11, 2026 12:06pm",
+        "importance_hint": 3
+      },
+      {
         "title": "<a href=\"https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring\" hreflang=\"en\">AI wearables company Vilo rolls out smart ring</a>",
         "url": "https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring",
         "summary": "Built on Signal OS, the Vilo Ring constantly tracks various health metrics, including sleep data, heart rate, temperature and more.",
         "source": "Fierce Healthcare",
         "published": "Dec 11, 2026 10:13am",
-        "importance_hint": 3
-      },
-      {
-        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide\" hreflang=\"en\">Millie rolls out AI-driven clinical operating system for healthcare providers nationwide</a>",
-        "url": "https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide",
-        "summary": "Millie OS connects patient interactions with operational workflows that span the entire care journey, including through it’s AI patient navigator Maia.",
-        "source": "Fierce Healthcare",
-        "published": "Dec 11, 2026 12:06pm",
         "importance_hint": 3
       },
       {
@@ -170,7 +202,7 @@
       {
         "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas\" hreflang=\"en\">Glimmer Health, Rural Health Hub partner to expand rural chronic pain care access in Texas</a>",
         "url": "https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas",
-        "summary": "The partnership will allows patients to see pain specialists directly from local clinics via telehealth appointments.",
+        "summary": "The partnership will allow patients to see pain specialists directly from local clinics via telehealth appointments.",
         "source": "Fierce Healthcare",
         "published": "Dec 14, 2026 3:56pm",
         "importance_hint": 3
@@ -192,35 +224,11 @@
         "importance_hint": 3
       },
       {
-        "title": "<a href=\"https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts\" hreflang=\"en\">Tampa General Hospital reignites court fight with Eli Lilly over 340B discounts in new suit</a>",
-        "url": "https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts",
-        "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
-        "source": "Fierce Healthcare",
-        "published": "Jul 8, 2026 3:48pm",
-        "importance_hint": 3
-      },
-      {
-        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—Froedtert ThedaCare CEO steps down; Withings taps healthcare vet to lead medical strategy</a>",
-        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
-        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
-        "source": "Fierce Healthcare",
-        "published": "Jan 7, 2026 3:20pm",
-        "importance_hint": 3
-      },
-      {
-        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies\" hreflang=\"en\">Current Health raises $17M to scale AI platform for advanced cancer therapies</a>",
-        "url": "https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies",
-        "summary": "Eighteen months since co-founder Christopher McGhee reacquired Current Health from Best Buy, the company secured $17 million to expand its advanced therapy monitoring business.",
-        "source": "Fierce Healthcare",
-        "published": "Dec 14, 2026 12:40pm",
-        "importance_hint": 3
-      },
-      {
-        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/trump-administration-delays-enforcement-medicaid-work-requirements-six-months\" hreflang=\"en\">31 states opt into grace period for Medicaid work requirement enforcement: KFF</a>",
-        "url": "https://www.fiercehealthcare.com/regulatory/trump-administration-delays-enforcement-medicaid-work-requirements-six-months",
-        "summary": "A new analysis from KFF shows that 31 states have opted into that hold harmless period.",
-        "source": "Fierce Healthcare",
-        "published": "Nov 13, 2026 7:13pm",
+        "title": "一次抽血筛查100种癌症，全球首款获批FDA",
+        "url": "https://www.36kr.com/p/4114671469938441",
+        "summary": "FDA批准全球首个多癌种早筛产品Galleri上市",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 16 Dec 2026 09:20:06 GMT",
         "importance_hint": 3
       }
     ],

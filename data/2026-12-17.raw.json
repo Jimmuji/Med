@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:48:42.130138+08:00",
+  "counts": {
+    "news": 17,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+        "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/",
+        "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 20:00:54 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Were your 2026 health AI predictions right?",
+        "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/",
+        "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 18:26:10 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+        "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/",
+        "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 18:20:49 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+        "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/",
+        "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 17:07:32 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+        "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/",
+        "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 14:40:48 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/",
+        "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 14:35:56 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+        "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/",
+        "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 14:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Senate hearing puts pressure on whole-leaf kratom",
+        "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/",
+        "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 12:52:53 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+        "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/",
+        "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+        "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/",
+        "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
+        "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/",
+        "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+        "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
+        "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+        "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/",
+        "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+        "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/",
+        "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
+        "source": "STAT News",
+        "published": "Wed, 16 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+        "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/",
+        "summary": "Highlights from the biggest hematology meeting of the year.",
+        "source": "STAT News",
+        "published": "Tue, 15 Dec 2026 20:29:15 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "「路肯医疗」完成数千万元 A + 轮融资，洛杉资本担任财务顾问",
+        "url": "https://www.36kr.com/p/4115760150955781",
+        "summary": "路肯医疗完成数千万元A+轮融资，获产业资本加持",
+        "source": "36Kr 医疗科技",
+        "published": "Thu, 17 Dec 2026 04:57:39 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "一次抽血筛查100种癌症，全球首款获批FDA",
+        "url": "https://www.36kr.com/p/4114671469938441",
+        "summary": "FDA批准全球首个多癌种早筛产品Galleri上市",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 16 Dec 2026 09:20:06 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+        "url": "https://huggingface.co/papers/2612.26079",
+        "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-15T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

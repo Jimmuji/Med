@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:05:33.203141+08:00",
+  "counts": {
+    "news": 29,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+        "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+        "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 22:22:42 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+        "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/",
+        "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 21:53:42 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+        "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/",
+        "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 16:54:29 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: CDC backs vaccines in measles fight",
+        "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/",
+        "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 15:16:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+        "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/",
+        "summary": "GSK announced yesterday afternoon it was buying Clement Therapeutics. The buyout is worth up to $1.4 billion, and will give GSK global rights to a respiratory drug called CMT-133.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 14:40:01 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/",
+        "summary": "Merck and Moderna said their mRNA cancer vaccine has shown preliminary efficacy against a form of bladder cancer",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 14:35:13 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+        "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/",
+        "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 13:59:57 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+        "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/",
+        "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 13:22:36 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+        "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+        "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 11:45:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+        "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/",
+        "summary": "When it comes to family medicine, “medical schools have a messaging problem.”",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+        "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/",
+        "summary": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+        "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+        "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "How health insurers built a system that ensures they come out ahead",
+        "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/",
+        "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+        "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/",
+        "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+        "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/",
+        "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
+        "source": "STAT News",
+        "published": "Thu, 17 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering\" hreflang=\"en\">Elevance Health's new alternative health plan aims for a retail-like experience. Here's why</a>",
+        "url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
+        "summary": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 11:28am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare\" hreflang=\"en\">Paragon Health Institute: Why lawmakers should look farther than the Trust Fund in shoring up Medicare</a>",
+        "url": "https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare",
+        "summary": "Policymakers need to look beyond the solvency of the Medicare Trust Fund in analyzing the true financial state of the program, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 4:13pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs\" hreflang=\"en\">Coalition for Health AI shares AI cybersecurity playbooks for healthcare orgs</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs",
+        "summary": "The playbooks aim to provide organizations with offensive and defensive guidance against AI cyberattacks.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 2:15pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hhs-restrict-340b-program-eligibility-thousands-hiv-tb-clinics\" hreflang=\"en\">HHS to restrict 340B program eligibility for thousands of HIV, TB clinics</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hhs-restrict-340b-program-eligibility-thousands-hiv-tb-clinics",
+        "summary": "Audits and reviews found many providers participating in the drug discount program under STD and tuberculosis eligibility did not provide care for those conditions, and were purchasing unrelated drugs, the administration said.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 1:49pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai\" hreflang=\"en\">Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager</a>",
+        "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+        "summary": "The fresh capital will expand its Sage product across care management, post discharge follow up, patient access and chronic condition support.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 11:31am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/social-network-roon-opens-platform-all-us-based-physicians\" hreflang=\"en\">Social network Roon opens up platform to all US-based physicians</a>",
+        "url": "https://www.fiercehealthcare.com/providers/social-network-roon-opens-platform-all-us-based-physicians",
+        "summary": "Physicians outside the U.S. can join by invitation, with broader international access expected in the coming months, executives say.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 3:31pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/finance/bean-formerly-hey-nouri-nabs-15m-seed-funding-expand-virtual-pediatric-obesity-clinic\" hreflang=\"en\">Bean, formerly Hey Nouri, nabs $15M seed funding to expand virtual pediatric obesity clinic</a>",
+        "url": "https://www.fiercehealthcare.com/finance/bean-formerly-hey-nouri-nabs-15m-seed-funding-expand-virtual-pediatric-obesity-clinic",
+        "summary": "The clinic is in-network with more than 500 insurance plans, covering approximately 85% of commercially insured individuals in 31 states.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 1:13pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/digital-health/oura-acquire-ai-virtual-primary-care-partner-counsel-health-625m\" hreflang=\"en\">Oura completes $625M acquisition of AI virtual primary care partner Counsel Health</a>",
+        "url": "https://www.fiercehealthcare.com/digital-health/oura-acquire-ai-virtual-primary-care-partner-counsel-health-625m",
+        "summary": "The companies have worked together since June, and more recently had shared plans to partner on CMS' 10-year ACCESS Model.",
+        "source": "Fierce Healthcare",
+        "published": "Nov 10, 2026 3:11pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows\" hreflang=\"en\">US healthcare spending reached $5.7T in 2025, CMS study shows</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows",
+        "summary": "Spending on healthcare reached $5.7 trillion in 2025, with the industry accounting for 18.5% of the United States' gross domestic product, according to new federal data.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 4:52pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/octobers-tight-margins-bad-debt-burden-threaten-hospitals-cash-reserves\" hreflang=\"en\">October's tight margins, bad debt burden threaten hospitals' cash reserves</a>",
+        "url": "https://www.fiercehealthcare.com/providers/octobers-tight-margins-bad-debt-burden-threaten-hospitals-cash-reserves",
+        "summary": "Culprits of weak operating margins reported in October—higher expenses on the non-labor side, eroding payer mix and the rising burden of bad debt and charity care services hospitals are shouldering due to policy changes—have been a constant through 2026.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 3:22pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit\" hreflang=\"en\">UnitedHealth to shift specialty pharmacy, home delivery to Optum Health unit</a>",
+        "url": "https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit",
+        "summary": "Industry giant UnitedHealth Group will shift its specialty pharmacy and home delivery services into its Optum Health unit, it announced as part of an investor event on Tuesday.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 1:58pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22\" hreflang=\"en\">CMS extends ACA enrollment deadline to Dec. 22</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22",
+        "summary": "The Trump administration has quietly extended the deadline for initial sign ups on the Affordable Care Act's exchanges.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 1:26pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "「路肯医疗」完成数千万元 A + 轮融资，洛杉资本担任财务顾问",
+        "url": "https://www.36kr.com/p/4115760150955781",
+        "summary": "路肯医疗完成数千万元A+轮融资，获产业资本加持",
+        "source": "36Kr 医疗科技",
+        "published": "Thu, 17 Dec 2026 04:57:39 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "一次抽血筛查100种癌症，全球首款获批FDA",
+        "url": "https://www.36kr.com/p/4114671469938441",
+        "summary": "FDA批准全球首个多癌种早筛产品Galleri上市",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 16 Dec 2026 09:20:06 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+        "url": "https://huggingface.co/papers/2612.25388",
+        "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activation magnitudes as a hidden pathology accompanying this plateau. Our analysis shows that adversarial training permits the discriminator to increase empirical real-fake separation by amplifying already-discriminative responses, without necessarily improving the underlying representation. Motivated by this observation, we re",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-14T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+        "url": "https://huggingface.co/papers/2612.24873",
+        "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-15T11:54:03.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

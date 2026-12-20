@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:49:07.055913+08:00",
+  "counts": {
+    "news": 30,
+    "papers": 1
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Opinion: What do students gain from the first two years of medical school?",
+        "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/",
+        "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+        "source": "STAT News",
+        "published": "Sat, 19 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+        "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 22:16:48 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+        "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+        "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 17:21:39 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+        "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/",
+        "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 15:58:05 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "CDC director announces some laid-off employees are returning to agency",
+        "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/",
+        "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 15:27:03 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Up and down the ladder: The latest comings and goings",
+        "url": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/",
+        "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 15:14:15 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "What to expect in biotech in 2027",
+        "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/",
+        "summary": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 14:56:13 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/",
+        "summary": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 14:47:41 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+        "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/",
+        "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 13:00:55 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+        "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/",
+        "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+        "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+        "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+        "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/",
+        "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "‘We have to fly off island for radiation and chemotherapy’",
+        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/",
+        "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/",
+        "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+        "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
+        "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
+        "source": "STAT News",
+        "published": "Fri, 18 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership\" hreflang=\"en\">Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
+        "summary": "The latest news from GE Healthcare, Apple, WellTheory, Calm Health and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 7:00pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian\" hreflang=\"en\">Luigi Mangione gets 35-year sentence in federal case over murder of former UnitedHealthcare CEO Brian Thompson</a>",
+        "url": "https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian",
+        "summary": "Luigi Mangione was sentenced to 35 years in federal prison for stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+        "source": "Fierce Healthcare",
+        "published": "Aug 14, 2026 11:28am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis\" hreflang=\"en\">Hospitals spend estimated $581M in 2026 on pro, college sports sponsorships: analysis</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis",
+        "summary": "A first-of-its-kind analysis found and verified 822 active sports sponsorship contracts with hospitals and health systems in 822, with nonprofits responsible for an outsized share of the dealmaking.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 5:43pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll\" hreflang=\"en\">Americans' support for a government-run health system grows: Gallup poll</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll",
+        "summary": "A new poll finds that the majority of Americans support a shift toward a government-run healthcare system.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze\" hreflang=\"en\">Industry Voices—How health system leaders need to respond to the 'Big Squeeze'</a>",
+        "url": "https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze",
+        "summary": "With financial impacts of 2025's H.R. 1 ramping up next year, health systems need to quickly become leaner and more effective, healthcare financial consultants write.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 11:21am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts\" hreflang=\"en\">HHS says it saved Medicare $42B in FY2025 through program integrity efforts</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
+        "summary": "The Trump administration has released new data looking at savings from its efforts to address fraud, waste and abuse.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 2:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Hospitals ask appeals court for emergency block on 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "Weeks after their bid was shot down by a district judge, the American Hospital Association and others are making a last-minute push with the First Circuit ahead of the pilot's Jan. 1 start date.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding\" hreflang=\"en\">California AG sues Trump admin over nearly $2.3B in frozen Medicaid funding</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
+        "summary": "The lawsuit alleges CMS exceeded its legal authority by creating an “unwritten policy” to withhold funding, did not provide notice or comment opportunity and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 10:22am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity\" hreflang=\"en\">CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity</a>",
+        "url": "https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
+        "summary": "In a moment echoing the market-expanding Wegovy pill approval that Novo clinched in late 2025, the Danish drugmaker has rounded out 2026 with a green light for CagriSema, an obesity agent expected to form the vanguard of a new wave of amylin analogue-incorporating combination therapies.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 2:26pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering\" hreflang=\"en\">Elevance Health's new alternative health plan aims for a retail-like experience. Here's why</a>",
+        "url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
+        "summary": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 11:28am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare\" hreflang=\"en\">Paragon Health Institute: Why lawmakers should look farther than the Trust Fund in shoring up Medicare</a>",
+        "url": "https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare",
+        "summary": "Policymakers need to look beyond the solvency of the Medicare Trust Fund in analyzing the true financial state of the program, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 4:13pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs\" hreflang=\"en\">Coalition for Health AI shares AI cybersecurity playbooks for healthcare orgs</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs",
+        "summary": "The playbooks aim to provide organizations with offensive and defensive guidance against AI cyberattacks.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 2:15pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "多项国际评测登顶，德适科技iMed-6 Horus展现中国医疗AI新突破",
+        "url": "https://www.36kr.com/p/4117340921434120",
+        "summary": "德适科技iMed-6 Horus连夺国际医疗AI多项第一",
+        "source": "36Kr 医疗AI",
+        "published": "Fri, 18 Dec 2026 07:14:57 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "从天使到 A+：路肯医疗的资本长跑，投资人怎么看国产超微创器械的进阶",
+        "url": "https://www.36kr.com/p/4117154307787012",
+        "summary": "路肯医疗融资历程折射微创器械赛道投资逻辑切换",
+        "source": "36Kr 医疗科技",
+        "published": "Fri, 18 Dec 2026 11:13:43 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "路肯医疗：锚定超微创外科器械国产替代，用医工协同搭建微创器械平台",
+        "url": "https://www.36kr.com/p/4117151590418438",
+        "summary": "路肯医疗以双轮驱动，深耕超微创腔镜器械平台化",
+        "source": "36Kr 医疗科技",
+        "published": "Fri, 18 Dec 2026 11:11:22 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "url": "https://huggingface.co/papers/2612.25928",
+        "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-16T00:24:25.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:42:17.250802+08:00",
+  "counts": {
+    "news": 14,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+        "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+        "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
+        "source": "STAT News",
+        "published": "Sun, 20 Dec 2026 19:56:40 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: What do students gain from the first two years of medical school?",
+        "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/",
+        "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+        "source": "STAT News",
+        "published": "Sat, 19 Dec 2026 12:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Senate sends healthcare legislative package to President Trump's desk</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "In the early hours of Sunday morning, the Senate finally pushed a legislative package with multiple healthcare priorities over the line, with multiple industry organizations celebrating the 11th hour congressional success.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership\" hreflang=\"en\">Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
+        "summary": "The latest news from GE Healthcare, Apple, WellTheory, Calm Health and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 7:00pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian\" hreflang=\"en\">Luigi Mangione gets 35-year sentence in federal case over murder of former UnitedHealthcare CEO Brian Thompson</a>",
+        "url": "https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian",
+        "summary": "Luigi Mangione was sentenced to 35 years in federal prison for stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+        "source": "Fierce Healthcare",
+        "published": "Aug 14, 2026 11:28am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis\" hreflang=\"en\">Hospitals spend estimated $581M in 2026 on pro, college sports sponsorships: analysis</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis",
+        "summary": "A first-of-its-kind analysis found and verified 822 active sports sponsorship contracts with hospitals and health systems in 822, with nonprofits responsible for an outsized share of the dealmaking.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 5:43pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll\" hreflang=\"en\">Americans' support for a government-run health system grows: Gallup poll</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll",
+        "summary": "A new poll finds that the majority of Americans support a shift toward a government-run healthcare system.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze\" hreflang=\"en\">Industry Voices—How health system leaders need to respond to the 'Big Squeeze'</a>",
+        "url": "https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze",
+        "summary": "With financial impacts of 2025's H.R. 1 ramping up next year, health systems need to quickly become leaner and more effective, healthcare financial consultants write.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 11:21am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts\" hreflang=\"en\">HHS says it saved Medicare $42B in FY2025 through program integrity efforts</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
+        "summary": "The Trump administration has released new data looking at savings from its efforts to address fraud, waste and abuse.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 2:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Hospitals ask appeals court for emergency block on 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "Weeks after their bid was shot down by a district judge, the American Hospital Association and others are making a last-minute push with the First Circuit ahead of the pilot's Jan. 1 start date.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding\" hreflang=\"en\">California AG sues Trump admin over nearly $2.3B in frozen Medicaid funding</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
+        "summary": "The lawsuit alleges CMS exceeded its legal authority by creating an “unwritten policy” to withhold funding, did not provide notice or comment opportunity and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 10:22am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity\" hreflang=\"en\">CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity</a>",
+        "url": "https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
+        "summary": "In a moment echoing the market-expanding Wegovy pill approval that Novo clinched in late 2025, the Danish drugmaker has rounded out 2026 with a green light for CagriSema, an obesity agent expected to form the vanguard of a new wave of amylin analogue-incorporating combination therapies.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 2:26pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering\" hreflang=\"en\">Elevance Health's new alternative health plan aims for a retail-like experience. Here's why</a>",
+        "url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
+        "summary": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 16, 2026 11:28am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare\" hreflang=\"en\">Paragon Health Institute: Why lawmakers should look farther than the Trust Fund in shoring up Medicare</a>",
+        "url": "https://www.fiercehealthcare.com/payers/paragon-health-institute-why-lawmakers-should-look-farther-trust-fund-shoring-medicare",
+        "summary": "Policymakers need to look beyond the solvency of the Medicare Trust Fund in analyzing the true financial state of the program, according to a new report.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 4:13pm",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+        "url": "https://huggingface.co/papers/2612.31363",
+        "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interacti",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-17T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+        "url": "https://huggingface.co/papers/2612.11317",
+        "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion archite",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-06T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "url": "https://huggingface.co/papers/2612.25928",
+        "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-16T00:24:25.000Z",
+        "importance_hint": 4
+      }
+    ]
+  }
+}

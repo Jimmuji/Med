@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:13:51.448644+08:00",
+  "counts": {
+    "news": 25,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "NIH launches first long Covid drug trial for young people",
+        "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
+        "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 17:53:08 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
+        "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/",
+        "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 15:37:49 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: FDA raises concerns about bias with Praxis trial",
+        "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/",
+        "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 14:51:02 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+        "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/",
+        "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 14:46:55 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/",
+        "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 14:41:50 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+        "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/",
+        "summary": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Incarcerated people should have the right to die",
+        "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/",
+        "summary": "“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: 3 psychedelics issues to watch in 2027",
+        "url": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/",
+        "summary": "Next year is expected to be a major turning point for psychedelics. Here are the issues we'll be watching.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
+        "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+        "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+        "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/",
+        "summary": "Hannah Neprash, a health economist, on why the challenge facing health insurers: deciding how much to pay for clinical AI.",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+        "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/",
+        "summary": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA",
+        "source": "STAT News",
+        "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+        "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+        "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
+        "source": "STAT News",
+        "published": "Sun, 20 Dec 2026 19:56:40 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai\" hreflang=\"en\">25,000-nurse Kaiser Permanente union launches 2-day strike over AI</a>",
+        "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai",
+        "summary": "The California Nurses Association said its demands for AI liability and data security protections were not being addressed in ongoing contract negotiations. Kaiser Permanente said its use of the technology is being mischaracterized, and that striking over the issue during the holiday season is \"irresponsible.\"",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 3:45pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/labor-department-proposes-expansion-association-health-plans\" hreflang=\"en\">Labor Department proposes expansion for association health plans</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/labor-department-proposes-expansion-association-health-plans",
+        "summary": "The Department of Labor issued a proposed rule on Monday that would enable business organizations or self-employed workers to join association health plans.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 3:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration\" hreflang=\"en\">Doximity, Wolters Kluwer expand Ask, UpToDate integration</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration",
+        "summary": "The expansion brings context from medical journals to Ask’s answers, and expands UpToDate access to all Ask users.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 12:16pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—Senate confirms 6 HHS leadership nominations, including deputy secretary, surgeon general</a>",
+        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 7, 2026 3:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Senate sends healthcare legislative package to President Trump's desk</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "In the early hours of Sunday morning, the Senate finally pushed a legislative package with multiple healthcare priorities over the line, with multiple industry organizations celebrating the 11th hour congressional success.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/superdial-secures-385m-advance-agent-agent-communication-between-providers-and-payers\" hreflang=\"en\">SuperDial secures $38.5M to advance agent-to-agent communication between providers and payers</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/superdial-secures-385m-advance-agent-agent-communication-between-providers-and-payers",
+        "summary": "SuperDial raised $38.5 million in series B financing as it expands beyond automating phone calls to building a broader AI platform for healthcare revenue cycle operations.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 8:37am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership\" hreflang=\"en\">Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
+        "summary": "The latest news from GE Healthcare, Apple, WellTheory, Calm Health and more.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 7:00pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian\" hreflang=\"en\">Luigi Mangione gets 35-year sentence in federal case over murder of former UnitedHealthcare CEO Brian Thompson</a>",
+        "url": "https://www.fiercehealthcare.com/payers/luigi-mangione-will-plead-guilty-federal-case-over-murder-unitedhealthcare-ceo-brian",
+        "summary": "Luigi Mangione was sentenced to 35 years in federal prison for stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+        "source": "Fierce Healthcare",
+        "published": "Aug 14, 2026 11:28am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis\" hreflang=\"en\">Hospitals spend estimated $581M in 2026 on pro, college sports sponsorships: analysis</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospitals-spend-estimated-581m-2026-pro-college-sports-sponsorships-analysis",
+        "summary": "A first-of-its-kind analysis found and verified 822 active sports sponsorship contracts with hospitals and health systems in 822, with nonprofits responsible for an outsized share of the dealmaking.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 17, 2026 5:43pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll\" hreflang=\"en\">Americans' support for a government-run health system grows: Gallup poll</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll",
+        "summary": "A new poll finds that the majority of Americans support a shift toward a government-run healthcare system.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 3:40pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze\" hreflang=\"en\">Industry Voices—How health system leaders need to respond to the 'Big Squeeze'</a>",
+        "url": "https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze",
+        "summary": "With financial impacts of 2025's H.R. 1 ramping up next year, health systems need to quickly become leaner and more effective, healthcare financial consultants write.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 11:21am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts\" hreflang=\"en\">HHS says it saved Medicare $42B in FY2025 through program integrity efforts</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
+        "summary": "The Trump administration has released new data looking at savings from its efforts to address fraud, waste and abuse.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 18, 2026 2:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "渗透率仅约3%的康复机器人，大市场中的小赛道如何成长？",
+        "url": "https://www.36kr.com/p/4121488767653762",
+        "summary": "低渗透率与放量信号并存",
+        "source": "36Kr 医疗科技",
+        "published": "Mon, 21 Dec 2026 10:11:30 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Ichnia: From General to Medical Deep Research",
+        "url": "https://huggingface.co/papers/2612.34550",
+        "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, a",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-20T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+        "url": "https://huggingface.co/papers/2612.31363",
+        "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interacti",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-17T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

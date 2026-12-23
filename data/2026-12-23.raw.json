@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:48:22.682201+08:00",
+  "counts": {
+    "news": 30,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+        "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
+        "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 17:36:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+        "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
+        "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 17:01:52 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Money, access, power: The MEHA summit",
+        "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/",
+        "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 16:14:29 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/",
+        "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 15:52:19 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+        "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/",
+        "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 15:46:59 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Deaths caused by infectious diseases are falling, study reports",
+        "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/",
+        "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 15:41:42 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: HHS watchdog probes Epic over information blocking",
+        "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+        "summary": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 14:32:11 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/",
+        "summary": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 14:06:02 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+        "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+        "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 12:20:56 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+        "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/",
+        "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "The new drug talk parents — and physicians — are having with teens",
+        "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/",
+        "summary": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
+        "url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/",
+        "summary": "Democrats demand answers from RFK Jr. over blanket conflict-of-interest waivers for preventive care panel members.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: At a Trump club, power players jostled for RFK Jr.’s attention — and influence on health care",
+        "url": "https://www.statnews.com/2026/12/22/meha-summit-lobbying-rfk-jr-make-everyone-healthy-again/",
+        "summary": "Robert F. Kennedy Jr., Billy Evans, and Caitlyn Jenner: It was a curious group, onlookers agreed, that strolled into the Trump International Golf Club last week.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Influencers promote testosterone for women. The science says something very different",
+        "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/",
+        "summary": "“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+        "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/",
+        "summary": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity\" hreflang=\"en\">Inside Elevance Health's push for greater data connectivity</a>",
+        "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+        "summary": "Elevance Health is putting a focus on interoperability in its efforts to make healthcare simpler, and recently earned a nod from Epic for that work.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 2:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved\" hreflang=\"en\">Consumer telehealth platforms, including Hims &amp; Hers and Ro, roll out Novo’s newly approved weight loss drug</a>",
+        "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+        "summary": "Following the FDA's Dec. 17 approval, Hims &amp; Hers, Ro and other companies announced plans to offer Novo's Glemway to eligible members.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 12:07pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death\" hreflang=\"en\">Measles update: CDC outlines plan to regain US elimination status; CDC issues health alert amid ongoing outbreaks and holiday travel</a>",
+        "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+        "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 13, 2026 3:23pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal\" hreflang=\"en\">2027 Outlook: Women’s health could see increased investment, research amid new federal attention</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+        "summary": "Women's health leaders anticipate increased investment, consolidation and greater adoption of AI and digital health tools in 2027, particularly in areas such as menopause care, diagnostics and preventive services.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 10:15am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten\" hreflang=\"en\">2027 Outlook: Value-based care enters its 'prove-it' year as budgets tighten</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
+        "summary": "Operationalizing value-based care remains painstakingly hard. Here are the top predictions for the next era of VBC, based on interviews with 18 experts across markets.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 4:03pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility\" hreflang=\"en\">2027 Outlook: Medicare Advantage's star ratings set for more volatility</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+        "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 1:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai\" hreflang=\"en\">25,000-nurse Kaiser Permanente union launches 2-day strike over AI</a>",
+        "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai",
+        "summary": "The California Nurses Association said its demands for AI liability and data security protections were not being addressed in ongoing contract negotiations. Kaiser Permanente said its use of the technology is being mischaracterized, and that striking over the issue during the holiday season is \"irresponsible.\"",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 3:45pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/labor-department-proposes-expansion-association-health-plans\" hreflang=\"en\">Labor Department proposes expansion for association health plans</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/labor-department-proposes-expansion-association-health-plans",
+        "summary": "The Department of Labor issued a proposed rule on Monday that would enable business organizations or self-employed workers to join association health plans.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 3:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration\" hreflang=\"en\">Doximity, Wolters Kluwer expand Ask, UpToDate integration</a>",
+        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration",
+        "summary": "The expansion brings context from medical journals to Ask’s answers, and expands UpToDate access to all Ask users.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 12:16pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders—Senate confirms 6 HHS leadership nominations, including deputy secretary, surgeon general</a>",
+        "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+        "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 7, 2026 3:20pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/sponsored/how-healthcare-can-prepare-q-day\" hreflang=\"en\">How healthcare can prepare for Q-Day</a>",
+        "url": "https://www.fiercehealthcare.com/sponsored/how-healthcare-can-prepare-q-day",
+        "summary": "Harvest-now, decrypt-later attacks put long-lived patient data at risk well before Q-Day arrives.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 4, 2026 9:30am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Senate sends healthcare legislative package to President Trump's desk</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "In the early hours of Sunday morning, the Senate finally pushed a legislative package with multiple healthcare priorities over the line, with multiple industry organizations celebrating the 11th hour congressional success.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "瑞士医疗科技企业Bewelab研发游戏化认知训练应用程序，辅助改善不健康饮食习惯 | 瑞士创新100强",
+        "url": "https://www.36kr.com/p/4124420377876104",
+        "summary": "可将用户食物渴望程度下降25%。",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 23 Dec 2026 06:24:52 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "千万级融资，儿童个护赛道又跑出一匹黑马？",
+        "url": "https://www.36kr.com/p/4123996507869185",
+        "summary": "三年吸引近1亿元融资。",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 23 Dec 2026 01:00:57 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "渗透率仅约3%的康复机器人，大市场中的小赛道如何成长？",
+        "url": "https://www.36kr.com/p/4121488767653762",
+        "summary": "低渗透率与放量信号并存",
+        "source": "36Kr 医疗科技",
+        "published": "Mon, 21 Dec 2026 10:11:30 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+        "url": "https://huggingface.co/papers/2612.31846",
+        "summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test pre",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-18T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+        "url": "https://huggingface.co/papers/2612.31817",
+        "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from s",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-18T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

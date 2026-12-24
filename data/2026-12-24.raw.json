@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:56:58.286665+08:00",
+  "counts": {
+    "news": 15,
+    "papers": 6
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+        "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "New vaccine tested in mice may prevent stomach cancer",
+        "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+        "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+        "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/",
+        "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 15:28:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+        "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/",
+        "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:43:37 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "How health insurance decides who deserves care and coverage",
+        "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/",
+        "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:38:55 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/",
+        "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:27:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+        "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/",
+        "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+        "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+        "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+        "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+        "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "3 numbers to watch in the struggle against chronic disease",
+        "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/",
+        "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT’s most memorable photos of 2026",
+        "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/",
+        "summary": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of&#8230;",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+        "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
+        "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 17:36:36 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+        "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
+        "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 17:01:52 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: Money, access, power: The MEHA summit",
+        "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/",
+        "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 16:14:29 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/",
+        "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+        "source": "STAT News",
+        "published": "Tue, 22 Dec 2026 15:52:19 +0000",
+        "importance_hint": 4
+      }
+    ],
+    "papers": [
+      {
+        "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+        "url": "https://huggingface.co/papers/2612.39286",
+        "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-22T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "url": "https://huggingface.co/papers/2612.39464",
+        "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modali",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-22T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+        "url": "https://huggingface.co/papers/2612.34691",
+        "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.\n  We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-20T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.35112",
+        "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through pl",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-20T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+        "url": "https://huggingface.co/papers/2612.30616",
+        "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, errors vary by model and change type; even explicitly reported changes are sometimes misdescribed. To t",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-17T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+        "url": "https://huggingface.co/papers/2612.36561",
+        "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each resp",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-21T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

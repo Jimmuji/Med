@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:16:33.212130+08:00",
+  "counts": {
+    "news": 28,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+        "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+        "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+        "source": "STAT News",
+        "published": "Thu, 24 Dec 2026 19:00:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+        "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/",
+        "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+        "source": "STAT News",
+        "published": "Thu, 24 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Women’s health needs more than recognition. It needs science",
+        "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/",
+        "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+        "source": "STAT News",
+        "published": "Thu, 24 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+        "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/",
+        "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+        "source": "STAT News",
+        "published": "Thu, 24 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+        "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "New vaccine tested in mice may prevent stomach cancer",
+        "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+        "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+        "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/",
+        "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 15:28:21 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+        "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/",
+        "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:43:37 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "How health insurance decides who deserves care and coverage",
+        "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/",
+        "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:38:55 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/",
+        "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 14:27:50 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+        "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/",
+        "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+        "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+        "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+        "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+        "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "3 numbers to watch in the struggle against chronic disease",
+        "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/",
+        "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT’s most memorable photos of 2026",
+        "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/",
+        "summary": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of&#8230;",
+        "source": "STAT News",
+        "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans\" hreflang=\"en\">Alignment Health taps Weight Watchers for new, cobranded MA plans</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+        "summary": "Alignment Health and Weight Watchers are teaming up to roll out two cobranded Medicare Advantage plans that center on weight management.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 11:57am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Healthcare's top 15 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026",
+        "summary": "Policy shifts, financial pressures and AI dominated readers' interests in 2026",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 8:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme\" hreflang=\"en\">FTC order forces US Anesthesia Partners to scale back business in Texas, settles antitrust litigation</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+        "summary": "The settlement, if approved by federal court, would resolve charges that USAP violated antitrust laws.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 17, 2025 5:34pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/editors-corner-fierce-health-payers-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Health Payer's top 10 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/payers/editors-corner-fierce-health-payers-top-10-stories-2026",
+        "summary": "Policy pressures, rising healthcare costs and concerns about vertical integration lead the way in Fierce Health Payer's most-read stories this year.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 3:04pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act\" hreflang=\"en\">2027 Outlook: Will policymakers go back to the drawing board on the No Surprises Act?</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act",
+        "summary": "The No Surprises Act took center stage in 2026, with payers and employers citing rising costs from the independent dispute resolution process.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 5:11pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027\" hreflang=\"en\">2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures</a>",
+        "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+        "summary": "2026’s unique convergence of macroeconomic pressures, policy and technology has set a new baseline for that relationship, healthcare industry advisors and consultants say.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 10:29am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity\" hreflang=\"en\">Inside Elevance Health's push for greater data connectivity</a>",
+        "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+        "summary": "Elevance Health is putting a focus on interoperability in its efforts to make healthcare simpler, and recently earned a nod from Epic for that work.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 2:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved\" hreflang=\"en\">Consumer telehealth platforms, including Hims &amp; Hers and Ro, roll out Novo’s newly approved weight loss drug</a>",
+        "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+        "summary": "Following the FDA's Dec. 17 approval, Hims &amp; Hers, Ro and other companies announced plans to offer Novo's Glemway to eligible members.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 12:07pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death\" hreflang=\"en\">Measles update: CDC outlines plan to regain US elimination status; CDC issues health alert amid ongoing outbreaks and holiday travel</a>",
+        "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+        "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 13, 2026 3:23pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal\" hreflang=\"en\">2027 Outlook: Women’s health could see increased investment, research amid new federal attention</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+        "summary": "Women's health leaders anticipate increased investment, consolidation and greater adoption of AI and digital health tools in 2027, particularly in areas such as menopause care, diagnostics and preventive services.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 10:15am",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten\" hreflang=\"en\">2027 Outlook: Value-based care enters its 'prove-it' year as budgets tighten</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
+        "summary": "Operationalizing value-based care remains painstakingly hard. Here are the top predictions for the next era of VBC, based on interviews with 18 experts across markets.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 4:03pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility\" hreflang=\"en\">2027 Outlook: Medicare Advantage's star ratings set for more volatility</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+        "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 1:37pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "2026基金新面孔：一级市场流行一人VC",
+        "url": "https://www.36kr.com/p/4124571363250441",
+        "summary": "他们告别高榕、BV，他用Agent做投研，她拉上杨天真做投资品牌",
+        "source": "36Kr 医疗AI",
+        "published": "Wed, 23 Dec 2026 10:05:27 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Omni-Agent: Harnessing Agents for Any Modality",
+        "url": "https://huggingface.co/papers/2612.35524",
+        "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-20T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+        "url": "https://huggingface.co/papers/2612.39286",
+        "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-22T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "url": "https://huggingface.co/papers/2612.39464",
+        "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modali",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-22T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

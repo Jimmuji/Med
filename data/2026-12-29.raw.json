@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:50:40.585593+08:00",
+  "counts": {
+    "news": 8,
+    "papers": 4
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+        "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
+        "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 05:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+        "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/",
+        "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: HIV prevention is being held back by American health policy",
+        "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+        "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+        "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/",
+        "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: 3 major trends to watch in telehealth",
+        "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/",
+        "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+        "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/",
+        "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "互联网医疗三巨头，退回货架",
+        "url": "https://www.36kr.com/p/4131773264142854",
+        "summary": "入口击穿",
+        "source": "36Kr 医疗AI",
+        "published": "Mon, 28 Dec 2026 13:44:27 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "哈佛最新研究，揭秘 AI 看病最大的坑",
+        "url": "https://www.36kr.com/p/4131046022948358",
+        "summary": "你以为在找 AI 看病，其实是自己给自己看病",
+        "source": "36Kr 医疗AI",
+        "published": "Mon, 28 Dec 2026 00:12:14 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+        "url": "https://huggingface.co/papers/2612.44071",
+        "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted tou",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-27T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+        "url": "https://huggingface.co/papers/2612.42483",
+        "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-princ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-25T19:00:00.000Z",
+        "importance_hint": 4
+      },
+      {
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://huggingface.co/papers/2612.41334",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can auton",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-23T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Language Models as Observers of Their Own Bias",
+        "url": "https://huggingface.co/papers/2612.34280",
+        "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-20T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

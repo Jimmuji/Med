@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:31:10.210461+08:00",
+  "counts": {
+    "news": 23,
+    "papers": 2
+  },
+  "items": {
+    "news": [
+      {
+        "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+        "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/",
+        "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+        "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+        "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "3 questions about drug and addiction policy to watch",
+        "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/",
+        "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+        "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
+        "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 05:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+        "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/",
+        "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: HIV prevention is being held back by American health policy",
+        "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+        "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+        "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/",
+        "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: 3 major trends to watch in telehealth",
+        "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/",
+        "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+        "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/",
+        "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+        "source": "STAT News",
+        "published": "Mon, 28 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes into law</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "President Donald Trump signed the Health Care Extenders and Improvement Act into law, a White House spokesperson confirmed Tuesday afternoon via a post on X.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Appeals court denies emergency block on 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "The American Hospital Association and others' last-minute push did not resonate with the First Circuit. The pilot is set to begin on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners\" hreflang=\"en\">Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid</a>",
+        "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+        "summary": "The Dec. 22 bid from UnitedHealth values the company at $28 per share in cash and ticking fees of up to an additional $2 per share for stockholders.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 26, 2026 11:42am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule\" hreflang=\"en\">CMS appeals court ruling that tossed its Medicaid 'medical frailty' definition</a>",
+        "url": "https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule",
+        "summary": "The Trump administration will appeal an October court ruling that tossed the definition it had established for \"medical frailty\" under national Medicaid work requirements.",
+        "source": "Fierce Healthcare",
+        "published": "Jun 30, 2026 4:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence\" hreflang=\"en\">California clears NorthBay Health's $450M hospital purchase from Providence</a>",
+        "url": "https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence",
+        "summary": "The deal to purchase a 198-bed Napa County hospital from Providence, the largest expansion in NorthBay Health's history, is set to close on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 28, 2026 12:04pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26\" hreflang=\"en\">Fierce Healthcare Fundraising Tracker '26: Ellipsis Health banks $70M for AI-driven care manager; Ascertain nabs $24M for agentic healthcare admin workflows platform</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
+        "summary": "Keep up with all the venture capital&nbsp;dollars being funneled into the health tech and digital health industries.",
+        "source": "Fierce Healthcare",
+        "published": "Feb 6, 2026 8:13am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes\" hreflang=\"en\">Humana study suggests mail-order prescription fulfillment may drive better outcomes</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes",
+        "summary": "A new study from Humana finds that fulfilling prescriptions through mail order can drive improved outcomes and adherence.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 3:11pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans\" hreflang=\"en\">Alignment Health taps Weight Watchers for new, cobranded MA plans</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+        "summary": "Alignment Health and Weight Watchers are teaming up to roll out two cobranded Medicare Advantage plans that center on weight management.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 11:57am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Healthcare's top 15 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026",
+        "summary": "Policy shifts, financial pressures and AI dominated readers' interests in 2026",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 8:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme\" hreflang=\"en\">FTC order forces US Anesthesia Partners to scale back business in Texas, settles antitrust litigation</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+        "summary": "The settlement, if approved by federal court, would resolve charges that USAP violated antitrust laws.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 17, 2025 5:34pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/editors-corner-fierce-health-payers-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Health Payer's top 10 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/payers/editors-corner-fierce-health-payers-top-10-stories-2026",
+        "summary": "Policy pressures, rising healthcare costs and concerns about vertical integration lead the way in Fierce Health Payer's most-read stories this year.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 3:04pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act\" hreflang=\"en\">2027 Outlook: Will policymakers go back to the drawing board on the No Surprises Act?</a>",
+        "url": "https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act",
+        "summary": "The No Surprises Act took center stage in 2026, with payers and employers citing rising costs from the independent dispute resolution process.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 21, 2026 5:11pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "2026年，海外有哪些消费创业公司拿到钱？",
+        "url": "https://www.36kr.com/p/4133994779485703",
+        "summary": "希望这份清单能够为你提供一些灵感。",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 30 Dec 2026 00:55:47 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "脑机接口步入冷静期，来年看什么？",
+        "url": "https://www.36kr.com/p/4133939495757317",
+        "summary": "2026年被视作脑机接口产业务实发展的临床元年",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 30 Dec 2026 00:08:52 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+        "url": "https://huggingface.co/papers/2612.37636",
+        "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, Slid",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-21T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+        "url": "https://huggingface.co/papers/2612.44391",
+        "summary": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences.\n  Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, G",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-27T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

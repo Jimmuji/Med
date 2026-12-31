@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:35:57.312639+08:00",
+  "counts": {
+    "news": 21,
+    "papers": 3
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+        "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+        "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+        "source": "STAT News",
+        "published": "Wed, 30 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+        "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/",
+        "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+        "source": "STAT News",
+        "published": "Wed, 30 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "Opinion: How the U.S. medical school association thinks about AI",
+        "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
+        "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+        "source": "STAT News",
+        "published": "Wed, 30 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "8 charts that show just how broken the U.S. health insurance system really is",
+        "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
+        "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+        "source": "STAT News",
+        "published": "Wed, 30 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+        "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/",
+        "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+        "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+        "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 5
+      },
+      {
+        "title": "3 questions about drug and addiction policy to watch",
+        "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/",
+        "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+        "source": "STAT News",
+        "published": "Tue, 29 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/advocate-aurora-health-agrees-575m-settlement-anticompetition-class-action\" hreflang=\"en\">Advocate Aurora Health agrees to $575M settlement in anticompetition class action</a>",
+        "url": "https://www.fiercehealthcare.com/providers/advocate-aurora-health-agrees-575m-settlement-anticompetition-class-action",
+        "summary": "The case brought in 2022 alleged the eastern Wisconsin system used its market strength to drive \"unreasonably high prices\" at the expense of employers.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 30, 2026 3:11pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings\" hreflang=\"en\">Blue Shield of California sues CMS to challenge 2027 Medicare Advantage star ratings</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
+        "summary": "Blue Shield of California has become the latest health plan to sue the government over the calculations for its 2027 Medicare Advantage star ratings.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 12, 2026 2:48pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes into law</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "President Donald Trump signed the Health Care Extenders and Improvement Act into law, a White House spokesperson confirmed Tuesday afternoon via a post on X.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Appeals court denies emergency block on 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "The American Hospital Association and others' last-minute push did not resonate with the First Circuit. The pilot is set to begin on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners\" hreflang=\"en\">Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid</a>",
+        "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+        "summary": "The Dec. 22 bid from UnitedHealth values the company at $28 per share in cash and ticking fees of up to an additional $2 per share for stockholders.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 26, 2026 11:42am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule\" hreflang=\"en\">CMS appeals court ruling that tossed its Medicaid 'medical frailty' definition</a>",
+        "url": "https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule",
+        "summary": "The Trump administration will appeal an October court ruling that tossed the definition it had established for \"medical frailty\" under national Medicaid work requirements.",
+        "source": "Fierce Healthcare",
+        "published": "Jun 30, 2026 4:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence\" hreflang=\"en\">California clears NorthBay Health's $450M hospital purchase from Providence</a>",
+        "url": "https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence",
+        "summary": "The deal to purchase a 198-bed Napa County hospital from Providence, the largest expansion in NorthBay Health's history, is set to close on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 28, 2026 12:04pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26\" hreflang=\"en\">Fierce Healthcare Fundraising Tracker '26: Ellipsis Health banks $70M for AI-driven care manager; Ascertain nabs $24M for agentic healthcare admin workflows platform</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
+        "summary": "Keep up with all the venture capital&nbsp;dollars being funneled into the health tech and digital health industries.",
+        "source": "Fierce Healthcare",
+        "published": "Feb 6, 2026 8:13am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes\" hreflang=\"en\">Humana study suggests mail-order prescription fulfillment may drive better outcomes</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes",
+        "summary": "A new study from Humana finds that fulfilling prescriptions through mail order can drive improved outcomes and adherence.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 3:11pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans\" hreflang=\"en\">Alignment Health taps Weight Watchers for new, cobranded MA plans</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+        "summary": "Alignment Health and Weight Watchers are teaming up to roll out two cobranded Medicare Advantage plans that center on weight management.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 11:57am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Healthcare's top 15 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026",
+        "summary": "Policy shifts, financial pressures and AI dominated readers' interests in 2026",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 8:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme\" hreflang=\"en\">FTC order forces US Anesthesia Partners to scale back business in Texas, settles antitrust litigation</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+        "summary": "The settlement, if approved by federal court, would resolve charges that USAP violated antitrust laws.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 17, 2025 5:34pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "2026年，海外有哪些消费创业公司拿到钱？",
+        "url": "https://www.36kr.com/p/4133994779485703",
+        "summary": "希望这份清单能够为你提供一些灵感。",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 30 Dec 2026 00:55:47 GMT",
+        "importance_hint": 3
+      },
+      {
+        "title": "脑机接口步入冷静期，来年看什么？",
+        "url": "https://www.36kr.com/p/4133939495757317",
+        "summary": "2026年被视作脑机接口产业务实发展的临床元年",
+        "source": "36Kr 医疗科技",
+        "published": "Wed, 30 Dec 2026 00:08:52 GMT",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "Learning the dynamics of clinical trajectories during hospitalization",
+        "url": "https://huggingface.co/papers/2612.47620",
+        "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million pa",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-29T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+        "url": "https://huggingface.co/papers/2612.45362",
+        "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band cov",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-27T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+        "url": "https://huggingface.co/papers/2612.45578",
+        "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-27T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}

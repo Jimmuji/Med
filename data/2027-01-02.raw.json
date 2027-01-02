@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:24:50.600442+08:00",
+  "counts": {
+    "news": 16,
+    "papers": 4
+  },
+  "items": {
+    "news": [
+      {
+        "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+        "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
+        "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+        "source": "STAT News",
+        "published": "Thu, 31 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "Opinion: The most-read First Opinions of 2026",
+        "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/",
+        "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
+        "source": "STAT News",
+        "published": "Thu, 31 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "STAT+: The top medical advances of 2026",
+        "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+        "summary": "By any measure, 2026 was a banner year for medical innovation.",
+        "source": "STAT News",
+        "published": "Thu, 31 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "3 trends to watch in trust in science",
+        "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
+        "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+        "source": "STAT News",
+        "published": "Thu, 31 Dec 2026 09:30:00 +0000",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/advocate-aurora-health-agrees-575m-settlement-anticompetition-class-action\" hreflang=\"en\">Advocate Aurora Health agrees to $575M settlement in anticompetition class action</a>",
+        "url": "https://www.fiercehealthcare.com/providers/advocate-aurora-health-agrees-575m-settlement-anticompetition-class-action",
+        "summary": "The case brought in 2022 alleged that the eastern Wisconsin system used its market strength to drive \"unreasonably high prices\" at the expense of employers.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 30, 2026 3:11pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings\" hreflang=\"en\">Blue Shield of California sues CMS to challenge 2027 Medicare Advantage star ratings</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
+        "summary": "Blue Shield of California has become the latest health plan to sue the government over the calculations for its 2027 Medicare Advantage star ratings.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 12, 2026 2:48pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements\" hreflang=\"en\">Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes into law</a>",
+        "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+        "summary": "President Donald Trump signed the Health Care Extenders and Improvement Act into law, a White House spokesperson confirmed Tuesday afternoon via a post on X.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 14, 2026 11:45am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again\" hreflang=\"en\">Appeals court denies emergency block on 340B rebate pilot</a>",
+        "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+        "summary": "The American Hospital Association and others' last-minute push did not resonate with the First Circuit. The pilot is set to begin on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 9, 2026 11:01am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners\" hreflang=\"en\">Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid</a>",
+        "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+        "summary": "The Dec. 22 bid from UnitedHealth values the company at $28 per share in cash and ticking fees of up to an additional $2 per share for stockholders.",
+        "source": "Fierce Healthcare",
+        "published": "Oct 26, 2026 11:42am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule\" hreflang=\"en\">CMS appeals court ruling that tossed its Medicaid 'medical frailty' definition</a>",
+        "url": "https://www.fiercehealthcare.com/payers/26-states-sue-cms-over-final-medicaid-work-requirements-rule",
+        "summary": "The Trump administration will appeal an October court ruling that tossed the definition it had established for \"medical frailty\" under national Medicaid work requirements.",
+        "source": "Fierce Healthcare",
+        "published": "Jun 30, 2026 4:07pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence\" hreflang=\"en\">California clears NorthBay Health's $450M hospital purchase from Providence</a>",
+        "url": "https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence",
+        "summary": "The deal to purchase a 198-bed Napa County hospital from Providence, the largest expansion in NorthBay Health's history, is set to close on Jan. 1.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 28, 2026 12:04pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26\" hreflang=\"en\">Fierce Healthcare Fundraising Tracker '26: Ellipsis Health banks $70M for AI-driven care manager; Ascertain nabs $24M for agentic healthcare admin workflows platform</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
+        "summary": "Keep up with all the venture capital&nbsp;dollars being funneled into the health tech and digital health industries.",
+        "source": "Fierce Healthcare",
+        "published": "Feb 6, 2026 8:13am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes\" hreflang=\"en\">Humana study suggests mail-order prescription fulfillment may drive better outcomes</a>",
+        "url": "https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes",
+        "summary": "A new study from Humana finds that fulfilling prescriptions through mail order can drive improved outcomes and adherence.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 3:11pm",
+        "importance_hint": 4
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans\" hreflang=\"en\">Alignment Health taps Weight Watchers for new, cobranded MA plans</a>",
+        "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+        "summary": "Alignment Health and Weight Watchers are teaming up to roll out two cobranded Medicare Advantage plans that center on weight management.",
+        "source": "Fierce Healthcare",
+        "published": "Dec 23, 2026 11:57am",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026\" hreflang=\"en\">Editor's Corner—Fierce Healthcare's top 15 stories of 2026</a>",
+        "url": "https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026",
+        "summary": "Policy shifts, financial pressures and AI dominated readers' interests in 2026",
+        "source": "Fierce Healthcare",
+        "published": "Dec 22, 2026 8:18pm",
+        "importance_hint": 3
+      },
+      {
+        "title": "<a href=\"https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme\" hreflang=\"en\">FTC order forces US Anesthesia Partners to scale back business in Texas, settles antitrust litigation</a>",
+        "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+        "summary": "The settlement, if approved by federal court, would resolve charges that USAP violated antitrust laws.",
+        "source": "Fierce Healthcare",
+        "published": "Jan 17, 2025 5:34pm",
+        "importance_hint": 3
+      }
+    ],
+    "papers": [
+      {
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "url": "https://huggingface.co/papers/2612.49350",
+        "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-29T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "url": "https://huggingface.co/papers/2612.50249",
+        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorith",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-30T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "url": "https://huggingface.co/papers/2612.36047",
+        "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activ",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-21T19:00:00.000Z",
+        "importance_hint": 3
+      },
+      {
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+        "url": "https://huggingface.co/papers/2612.47693",
+        "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To repres",
+        "source": "HuggingFace Papers (Medical)",
+        "published": "2026-12-29T19:00:00.000Z",
+        "importance_hint": 3
+      }
+    ]
+  }
+}
